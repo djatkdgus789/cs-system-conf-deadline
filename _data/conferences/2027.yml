@@ -425,6 +425,32 @@
 
 # Database ------------------------------------------------------------------
 
+- title: EDBT (Cycle 1)
+  year: 2027
+  id: edbt27c1
+  full_name: International Conference on Extending Database Technology
+  link: https://edbticdt2027.github.io/contents/important_dates.html
+  deadline: "2026-02-04 17:00:00"
+  timezone: America/Los_Angeles
+  notification: "2026-04-04"
+  place: Lille, France
+  date: April 6-9, 2027
+  sub: [ DB ]
+  note: First of three research-track cycles; at most three submissions per author per round. Author feedback 2026-03-19. First decision (accept/reject/revise) shown; revised papers due 2026-05-04, final decision 2026-05-27. All EDBT 2027 times are "5pm PST" per the important-dates page; shown as 5 pm Pacific (PDT in summer, an hour earlier than PST - the safer reading).
+
+- title: EDBT (Cycle 2)
+  year: 2027
+  id: edbt27c2
+  full_name: International Conference on Extending Database Technology
+  link: https://edbticdt2027.github.io/contents/important_dates.html
+  deadline: "2026-06-10 17:00:00"
+  timezone: America/Los_Angeles
+  notification: "2026-08-08"
+  place: Lille, France
+  date: April 6-9, 2027
+  sub: [ DB ]
+  note: Second of three research-track cycles; at most three submissions per author per round. Author feedback 2026-07-23. First decision (accept/reject/revise) shown; revised papers due 2026-09-07, final decision 2026-09-30. All EDBT 2027 times are "5pm PST" per the important-dates page; shown as 5 pm Pacific (PDT in summer, an hour earlier than PST - the safer reading).
+
 - title: VLDB (October round)
   year: 2027
   id: vldb27oct
@@ -450,7 +476,7 @@
   place: Lille, France
   date: April 6-9, 2027
   sub: [ DB ]
-  note: Last of three research-track cycles. EDBT deadlines are 5 pm Pacific, not AoE. First decision (accept/reject/revise) shown; final decision after revision 2027-01-27.
+  note: Last of three research-track cycles; at most three submissions per author per round. Author feedback 2026-11-19. First decision (accept/reject/revise) shown; revised papers due 2027-01-04, final decision 2027-01-27. All EDBT 2027 times are "5pm PST" per the important-dates page; shown as 5 pm Pacific (PDT in summer, an hour earlier than PST - the safer reading).
 
 - title: SIGMOD (Round 4)
   year: 2027

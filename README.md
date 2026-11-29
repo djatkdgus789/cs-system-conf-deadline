@@ -30,7 +30,7 @@ date came from — check it before you rely on one.
 
 ## What's covered
 
-55 deadlines, for 2027 editions and SIGMOD 2028 (last checked 2026-11-29). A struck-through paper deadline has already closed. The site
+57 deadlines, for 2027 editions and SIGMOD 2028 (last checked 2026-11-29). A struck-through paper deadline has already closed. The site
 hides closed deadlines, but they stay in the data files and in this table as the record of
 the cycle.
 
@@ -89,6 +89,8 @@ Regenerate this table with `python3 scripts/upcoming.py --markdown`.
 
 | Conference | Abstract | Paper | Timezone | Notification | Conference dates | Venue | CORE | CSRankings | KIISE | BK21 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [EDBT (Cycle 1) 2027](https://edbticdt2027.github.io/contents/important_dates.html) | — | ~~2026-02-04~~ | America/Los_Angeles | 2026-04-04 | April 6-9, 2027 | Lille, France | B | — | 우수 | 2 |
+| [EDBT (Cycle 2) 2027](https://edbticdt2027.github.io/contents/important_dates.html) | — | ~~2026-06-10~~ | America/Los_Angeles | 2026-08-08 | April 6-9, 2027 | Lille, France | B | — | 우수 | 2 |
 | [VLDB (October round) 2027](https://www.vldb.org/2027/important-dates.html) | 2026-09-25 | ~~2026-10-01~~ | America/Los_Angeles | 2026-11-15 | August 23-27, 2027 | Athens, Greece | A* | ✓ | 최우수 | 4 |
 | [EDBT (Cycle 3) 2027](https://edbticdt2027.github.io/contents/important_dates.html) | — | ~~2026-10-07~~ | America/Los_Angeles | 2026-12-05 | April 6-9, 2027 | Lille, France | B | — | 우수 | 2 |
 | [SIGMOD (Round 4) 2027](https://2027.sigmod.org/calls_papers_important_dates.shtml) | 2026-10-10 | ~~2026-10-17~~ | AoE | 2027-01-19 | June 13-18, 2027 | Huntington Beach, CA, USA | A* | ✓ | 최우수 | 4 |

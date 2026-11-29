@@ -27,12 +27,12 @@
   id: edbt28r1x
   expected: true
   link: https://edbticdt2027.github.io/
-  deadline: '2027-02-04 13:00:00'
-  timezone: AoE
+  deadline: '2027-02-04 17:00:00'
+  timezone: America/Los_Angeles
   sub: &id001
   - DB
-  based_on: 'EDBT 2027: 2026-02-04 13:00:00 (AoE)'
-  based_on_source: ccf-deadlines (https://edbticdt2027.github.io/)
+  based_on: 'EDBT 2027: 2026-02-04 17:00:00 (America/Los_Angeles)'
+  based_on_source: EDBT 2027 important dates ("All times are 5pm PST")
 - title: SoCC (first round)
   year: 2027
   id: socc27r1x
@@ -406,11 +406,11 @@
   id: edbt28r2x
   expected: true
   link: https://edbticdt2027.github.io/
-  deadline: '2027-06-10 12:00:00'
-  timezone: AoE
+  deadline: '2027-06-10 17:00:00'
+  timezone: America/Los_Angeles
   sub: *id001
-  based_on: 'EDBT 2027: 2026-06-10 12:00:00 (AoE)'
-  based_on_source: ccf-deadlines (https://edbticdt2027.github.io/)
+  based_on: 'EDBT 2027: 2026-06-10 17:00:00 (America/Los_Angeles)'
+  based_on_source: EDBT 2027 important dates ("All times are 5pm PST")
 - title: ICDE (Round 1)
   year: 2028
   id: icde28r1x
@@ -587,11 +587,11 @@
   id: edbt28r3x
   expected: true
   link: https://edbticdt2027.github.io/
-  deadline: '2027-10-07 12:00:00'
-  timezone: AoE
+  deadline: '2027-10-07 17:00:00'
+  timezone: America/Los_Angeles
   sub: *id001
-  based_on: 'EDBT 2027: 2026-10-07 12:00:00 (AoE)'
-  based_on_source: ccf-deadlines (https://edbticdt2027.github.io/)
+  based_on: 'EDBT 2027: 2026-10-07 17:00:00 (America/Los_Angeles)'
+  based_on_source: EDBT 2027 important dates ("All times are 5pm PST")
 - title: FPGA
   year: 2028
   id: fpga28x
