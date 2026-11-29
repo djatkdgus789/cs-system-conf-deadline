@@ -64,6 +64,9 @@ MANUAL = {
     "NVMSA": {"year": 2026, "timezone": "AoE",
               "rounds": [{"deadline": "2026-04-20 23:59:59"}],
               "source": "NVMSA 2026 deadline as listed by an aggregator (official page not reachable; no timezone)"},
+    "EMNLP": {"year": 2026, "timezone": "AoE",
+              "rounds": [{"deadline": "2026-05-25 23:59:59"}],
+              "source": "EMNLP 2026 call: ARR May 2026 cycle (the dataset's second date is the commitment deadline, not a submission round)"},
     # In the dataset, but recorded there as an extended deadline (or wrong zone).
     "ICDCS": {"year": 2026, "timezone": "AoE",
               "rounds": [{"abstract_deadline": "2025-12-05 23:59:59", "deadline": "2025-12-12 23:59:59"}],
@@ -135,6 +138,13 @@ def dataset_editions(dataset_dir: str) -> dict:
         if docs:
             out[os.path.splitext(os.path.basename(path))[0]] = docs[0]
     return out
+
+
+# Series held every other year: the next edition is two years after the last.
+EVERY = {"ICCV": 2, "ECCV": 2}
+
+# Series with no regular cycle, which get no estimate at all.
+NO_ESTIMATE = {"NAACL": "held irregularly (2024, 2025, 2027); the next edition is not announced"}
 
 
 # Zone names the dataset uses that are not IANA names or our own aliases.
@@ -224,15 +234,19 @@ def main() -> int:
         if base is None:
             skipped.append(f"{name}: no previous deadline on record")
             continue
-        if base["year"] < now.year - 1:
+        if name in NO_ESTIMATE:
+            skipped.append(f"{name}: {NO_ESTIMATE[name]}")
+            continue
+        step = EVERY.get(name, 1)
+        if base["year"] < now.year - step:
             skipped.append(f"{name}: last edition on record is {base['year']}")
             continue
         tz = resolve_tz(base["timezone"])
-        year = base["year"] + 1
+        year = base["year"] + step
         total = len(base["rounds"])
         for i, item in enumerate(sorted(base["rounds"], key=lambda r: str(r["deadline"]))):
             old = parse(item["deadline"])
-            new = add_years(old, 1)
+            new = add_years(old, step)
             if new.replace(tzinfo=tz) <= now:
                 continue  # the estimate is already in the past: nothing to count down to
             label = round_label(name, item, i, total)
@@ -245,7 +259,7 @@ def main() -> int:
             }
             abstract = parse(item.get("abstract_deadline"))
             if abstract:
-                entry["abstract_deadline"] = add_years(abstract, 1).strftime(FMT)
+                entry["abstract_deadline"] = add_years(abstract, step).strftime(FMT)
             entry["deadline"] = new.strftime(FMT)
             entry["timezone"] = base["timezone"]
             entry["sub"] = w["sub"]

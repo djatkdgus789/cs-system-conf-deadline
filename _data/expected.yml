@@ -70,6 +70,18 @@
   - HPC
   based_on: 'Euro-Par 2026: 2026-03-06 23:59:59 (AoE)'
   based_on_source: Euro-Par 2026 call for papers, before its extension
+- title: ICCV
+  year: 2027
+  id: iccv27x
+  expected: true
+  link: https://iccv.thecvf.com/
+  abstract_deadline: '2027-03-04 09:59:59'
+  deadline: '2027-03-08 09:59:59'
+  timezone: UTC+0
+  sub:
+  - AI
+  based_on: 'ICCV 2025: 2025-03-08 09:59:59 (UTC+0)'
+  based_on_source: ccf-deadlines (https://iccv.thecvf.com/Conferences/2025)
 - title: CLOUD
   year: 2027
   id: cloud27x
@@ -260,6 +272,18 @@
   - HPC
   based_on: 'ICPP 2026: 2026-05-01 23:59:59 (AoE)'
   based_on_source: ccf-deadlines (https://icpp2026.github.io/)
+- title: NeurIPS
+  year: 2027
+  id: neurips27x
+  expected: true
+  link: https://neurips.cc/
+  abstract_deadline: '2027-05-05 11:59:59'
+  deadline: '2027-05-07 11:59:59'
+  timezone: UTC+0
+  sub:
+  - AI
+  based_on: 'NeurIPS 2026: 2026-05-07 11:59:59 (UTC+0)'
+  based_on_source: ccf-deadlines (https://neurips.cc/Conferences/2026)
 - title: EuroSys (Spring)
   year: 2028
   id: eurosys28r1x
@@ -318,6 +342,18 @@
   - ARCH
   based_on: 'IISWC 2026: 2026-05-21 23:59:59 (AoE)'
   based_on_source: ccf-deadlines (https://iiswc.org/iiswc2026/)
+- title: EMNLP
+  year: 2027
+  id: emnlp27x
+  expected: true
+  link: https://2027.emnlp.org/
+  deadline: '2027-05-25 23:59:59'
+  timezone: AoE
+  sub:
+  - AI
+  based_on: 'EMNLP 2026: 2026-05-25 23:59:59 (AoE)'
+  based_on_source: 'EMNLP 2026 call: ARR May 2026 cycle (the dataset''s second date is the commitment
+    deadline, not a submission round)'
 - title: RTSS
   year: 2027
   id: rtss27x
@@ -409,6 +445,18 @@
   - NET
   based_on: 'HotNets 2026: 2026-07-16 23:59:59 (UTC-12)'
   based_on_source: ccf-deadlines (https://conferences.sigcomm.org/hotnets/2026/)
+- title: AAAI
+  year: 2028
+  id: aaai28x
+  expected: true
+  link: https://aaai.org/conference/aaai/
+  abstract_deadline: '2027-07-21 23:59:59'
+  deadline: '2027-07-28 23:59:59'
+  timezone: UTC-12
+  sub:
+  - AI
+  based_on: 'AAAI 2027: 2026-07-28 23:59:59 (UTC-12)'
+  based_on_source: ccf-deadlines (https://aaai.org/conference/aaai/aaai-27/)
 - title: HPCA
   year: 2028
   id: hpca28x
@@ -522,6 +570,18 @@
   sub: *id006
   based_on: 'EuroSys 2027: 2026-09-24 23:59:59 (AoE)'
   based_on_source: ccf-deadlines (https://2027.eurosys.org/)
+- title: ICLR
+  year: 2028
+  id: iclr28x
+  expected: true
+  link: https://iclr.cc/
+  abstract_deadline: '2027-09-18 23:59:59'
+  deadline: '2027-09-25 23:59:59'
+  timezone: AoE
+  sub:
+  - AI
+  based_on: 'ICLR 2027: 2026-09-25 23:59:59 (AoE)'
+  based_on_source: ccf-deadlines (https://iclr.cc/Conferences/2027)
 - title: EDBT (Cycle 3)
   year: 2028
   id: edbt28r3x
@@ -613,6 +673,18 @@
   - SYS
   based_on: 'ISCA 2027: 2026-11-16 23:59:59 (AoE)'
   based_on_source: ccf-deadlines (https://iscaconf.org/isca2027/)
+- title: CVPR
+  year: 2028
+  id: cvpr28x
+  expected: true
+  link: https://cvpr.thecvf.com/
+  abstract_deadline: '2027-11-10 23:59:59'
+  deadline: '2027-11-16 23:59:59'
+  timezone: UTC-12
+  sub:
+  - AI
+  based_on: 'CVPR 2027: 2026-11-16 23:59:59 (UTC-12)'
+  based_on_source: ccf-deadlines (https://cvpr.thecvf.com/Conferences/2027)
 - title: DAC
   year: 2028
   id: dac28x
@@ -636,3 +708,15 @@
   sub: *id009
   based_on: 'MMSys 2027: 2026-11-19 23:59:59 (AoE)'
   based_on_source: ccf-deadlines (https://2027.acmmmsys.org)
+- title: ECCV
+  year: 2028
+  id: eccv28x
+  expected: true
+  link: https://eccv.ecva.net/
+  abstract_deadline: '2028-02-26 14:00:00'
+  deadline: '2028-03-05 14:00:00'
+  timezone: UTC-8
+  sub:
+  - AI
+  based_on: 'ECCV 2026: 2026-03-05 14:00:00 (UTC-8)'
+  based_on_source: ccf-deadlines (https://eccv.ecva.net/)

@@ -417,3 +417,78 @@
   status: >
     As of 2026-11-29: Both SenSys 2027 deadlines closed (2026-06-05, 2026-11-05). No
     SenSys 2028 site or call.
+
+- name: NeurIPS
+  ccfddl: nips
+  cfp: https://neurips.cc/
+  sub: [ AI ]
+  status: >
+    As of 2026-11-29 no NeurIPS 2027 call or dates on neurips.cc; the Future Meetings
+    page lists 2027 only as 'Europe' (no city/dates; 2028 = Western United States). The
+    2026 call (main-track deadlines May 4/6, 2026 AoE) was out by April 2026, with
+    submissions opening April 15, 2026.
+
+- name: ICLR
+  ccfddl: iclr
+  cfp: https://iclr.cc/
+  sub: [ AI ]
+  status: >
+    As of 2026-11-29 no ICLR 2028 call, venue or dates; iclr.cc Future Meetings shows no
+    2028 entry (ICLR 2027 = San Francisco, Apr 26-30, 2027). The ICLR 2027 call (Sept
+    2026 deadlines) was the current one.
+
+- name: CVPR
+  ccfddl: cvpr
+  cfp: https://cvpr.thecvf.com/
+  sub: [ AI ]
+  status: >
+    As of 2026-11-29 the CVF conferences page lists CVPR 2028 in San Antonio (general
+    chairs named) but no dates and no call; the CVPR 2027 call (Nov 2026 deadlines) just
+    closed.
+
+- name: ICCV
+  ccfddl: iccv
+  cfp: https://iccv.thecvf.com/
+  sub: [ AI ]
+  status: >
+    As of 2026-11-29 ICCV 2027 has venue/dates but no paper deadline or call: Hong Kong
+    Convention and Exhibition Centre; iccv.thecvf.com/Conferences/2027/Dates lists Oct
+    3-7, 2027 (workshops/tutorials Oct 3-4, main Oct 5-7) while the ICCV and CVF
+    homepages say Oct 2-8, 2027.
+
+- name: ECCV
+  ccfddl: eccv
+  cfp: https://eccv.ecva.net/
+  sub: [ AI ]
+  status: >
+    As of 2026-11-29 no ECCV 2028 venue, dates or call on ecva.net (ECVA site still
+    shows ECCV 2026 Malmö; city list has no 2028 entry). Biennial (even years).
+
+- name: EMNLP
+  ccfddl: emnlp
+  cfp: https://2027.emnlp.org/
+  sub: [ AI ]
+  status: >
+    As of 2026-11-29 no EMNLP 2027 call; ACL's Joint Call for Workshop Proposals 2027
+    says EMNLP 2027 will be hybrid, physically in Mexico or Central America, tentatively
+    early November 2027 (dates TBA). ARR dates page names no EMNLP 2027 cycle yet (also
+    watch https://aclrollingreview.org/dates).
+
+- name: NAACL
+  ccfddl: naacl
+  cfp: https://naacl.org/
+  sub: [ AI ]
+  status: >
+    NAACL 2027 exists (San Francisco, June 1-5, 2027) but its ARR submission deadline
+    (Oct 12, 2026) has passed; its commitment deadline Dec 23, 2026 is still open for
+    already-reviewed papers. No later NAACL edition (2028 or after) is announced as of
+    2026-11-29 - nothing on naacl.org/aclweb.org.
+
+- name: AAAI
+  ccfddl: aaai
+  cfp: https://aaai.org/conference/aaai/
+  sub: [ AI ]
+  status: >
+    As of 2026-11-29 no AAAI-28 venue, dates or call on aaai.org; the AAAI conference
+    page still lists AAAI-27 (Montréal, Feb 16-23, 2027) as the next conference. The
+    AAAI-27 author timeline opened in June 2026.

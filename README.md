@@ -1,7 +1,7 @@
 # CS System Conference Deadlines
 
-Countdowns to computer **systems**, **architecture**, **ML systems**, **HPC**, **database** and
-**networking** conference deadlines.
+Countdowns to computer **systems**, **architecture**, **ML systems**, **HPC**, **database**,
+**networking** and **AI** conference deadlines.
 
 Built on [ai-deadlines](https://github.com/abhshkdz/ai-deadlines) by
 [abhshkdz](https://github.com/abhshkdz), via the
@@ -25,7 +25,7 @@ date came from — check it before you rely on one.
 
 ## What's covered
 
-48 deadlines, for 2027 editions and SIGMOD 2028 (last checked 2026-11-29). A struck-through paper deadline has already closed. The site
+55 deadlines, for 2027 editions and SIGMOD 2028 (last checked 2026-11-29). A struck-through paper deadline has already closed. The site
 hides closed deadlines, but they stay in the data files and in this table as the record of
 the cycle.
 
@@ -109,11 +109,23 @@ Regenerate this table with `python3 scripts/upcoming.py --markdown`.
 | [SIGCOMM 2027](https://conferences.sigcomm.org/sigcomm/2027/submission/) | — | 2027-02-02 | AoE | — | August 8-12, 2027 | Bangkok, Thailand | A* | ✓ | 최우수 | 4 |
 | [IMC (Cycle 2) 2027](https://conferences.sigcomm.org/imc/2027/submission-instructions/) | 2027-03-31 | 2027-04-07 | AoE | 2027-07-22 | October 25-29, 2027 | Atlanta, GA, USA | A | ✓ | 우수 | 2 |
 | [CoNEXT (June cycle) 2027](https://conferences.sigcomm.org/co-next/2027/) | 2027-05-28 | 2027-06-04 | AoE | 2027-09-10 | December 6-9, 2027 | Rio de Janeiro, Brazil | A | — | 최우수 | 3 |
+
+### AI (`AI`)
+
+| Conference | Abstract | Paper | Timezone | Notification | Conference dates | Venue | CORE | CSRankings | KIISE | BK21 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [AAAI 2027](https://aaai.org/conference/aaai/aaai-27/main-technical-track-call/) | 2026-07-21 | ~~2026-07-28~~ | UTC-12 | 2026-11-30 | February 16-23, 2027 | Montréal, Canada | A* | ✓ | 최우수 | 4 |
+| [ICLR 2027](https://iclr.cc/Conferences/2027/CallForPapers) | 2026-09-18 | ~~2026-09-25~~ | AoE | 2026-12-16 | April 26-30, 2027 | San Francisco, CA, USA | A* | ✓ | 최우수 | — |
+| [NAACL 2027](https://2027.naacl.org/calls/main_conference_papers/) | — | ~~2026-10-12~~ | AoE | 2027-02-10 | June 1-5, 2027 | San Francisco, CA, USA | A | ✓ | 최우수 | 2 |
+| [CVPR 2027](https://cvpr.thecvf.com/Conferences/2027/CallForPapers) | 2026-11-10 | ~~2026-11-16~~ | AoE | 2027-02-25 | June 20-24, 2027 | Seattle, WA, USA | A* | ✓ | 최우수 | 4 |
+| [ACL 2027](https://2027.aclweb.org/calls/main/) | — | 2027-01-04 | AoE | — | August 17-22, 2027 | Kyoto, Japan | A* | ✓ | 최우수 | 4 |
+| [IJCAI 2027](https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/) | 2027-01-04 | 2027-01-11 | AoE | 2027-04-21 | August 7-13, 2027 | Kyoto, Japan | A* | ✓ | 우수 | 4 |
+| [ICML 2027](https://icml.cc/Conferences/2027/CallForPapers) | 2027-01-14 | 2027-01-22 | AoE | 2027-05-03 | July 31 - August 6, 2027 | Rio de Janeiro, Brazil | A* | ✓ | 최우수 | 4 |
 <!-- END conference-table -->
 
 ### Not yet listed
 
-46 conferences are tracked but have no open entry — either their next CFP is not out, or every
+54 conferences are tracked but have no open entry — either their next CFP is not out, or every
 round of their 2027 edition has closed and the next edition has not opened. They live in
 [`_data/watchlist.yml`](_data/watchlist.yml) with the page to confirm against and what is known so
 far. Several have announced a venue and dates while withholding deadlines:
@@ -125,6 +137,12 @@ far. Several have announced a venue and dates while withholding deadlines:
 | ICPP 2027 | Sapporo, Japan, September 13-17, 2027. "Call for Papers coming soon." |
 | NSDI '28 | Hyatt Regency Santa Clara, May 9-11, 2028. |
 | FAST '28 | Seattle, February 28 - March 1, 2028. |
+| SC27 | Colorado Convention Center, Denver, November 14-19, 2027. |
+| ESWEEK 2027 | Long Beach, CA, October 10-15, 2027 (EMSOFT, CASES, CODES+ISSS). "CFP coming soon." |
+| ICCV 2027 | Hong Kong Convention and Exhibition Centre, October 2027. |
+| EMNLP 2027 | Mexico or Central America, tentatively early November 2027 (hybrid). |
+| NeurIPS 2027 | "Europe" — no city or dates yet. |
+| CVPR 2028 | San Antonio, TX; no dates yet. |
 
 The rest have nothing announced for their next edition:
 
@@ -136,6 +154,7 @@ The rest have nothing announced for their next edition:
 - **ML System**: EuroMLSys, and the next MLSys
 - **Database**: BigData, CIDR (2028), and the next ICDE and EDBT
 - **Network**: HotNets
+- **AI**: NeurIPS, ICLR (2028), CVPR (2028), ICCV, ECCV (2028), EMNLP, NAACL, AAAI (2028)
 
 EMSOFT, CASES and CODES+ISSS share one set of deadlines through Embedded Systems Week, so they
 will open together. DIMES and PLOS are SOSP workshops, CHEOPS is a EuroSys workshop, and GPGPU
@@ -188,7 +207,10 @@ edition's call; eleven dataset dates turned out to be extensions or the wrong ti
 GPGPU, CF, ISLPED, Euro-Par, CLOUD, PACT, CLUSTER, SYSTOR, RTSS, HotStorage) and were replaced.
 The same table covers series the dataset does not track. MASCOTS and NVMSA rest on an
 aggregator's listing because their official pages could not be read; PLOS (no deadline found)
-and VEE (last held in 2022) get no estimate.
+and VEE (last held in 2022) get no estimate. ICCV and ECCV run every other year, so their
+estimates move the last deadline forward two years; NAACL meets irregularly and gets none. For
+ACL-family conferences (EMNLP) the base is the ACL Rolling Review submission deadline, not the
+later commitment deadline.
 
 Treat them as "roughly when", never as a date to plan a submission around: conferences move their
 deadlines by days or weeks from year to year, and the dataset itself is sometimes a day off. Once a
@@ -255,7 +277,7 @@ then filled year by year from the documents themselves:
 
 Where both had the same year and disagreed — 14 cases — the value backed by the more official
 document was kept (PC chairs' message or proceedings front matter first); the file header lists
-each decision. 65 of the 67 tracked conferences have at least one year (430 conference-years, 15 of them rate only); 25 have nine or ten of the ten years.
+each decision. 76 of the 78 tracked conferences have at least one year (520 conference-years, 15 of them rate only); 33 have nine or ten of the ten years. The eleven AI conferences come from the same two datasets; the file header explains how their disagreements (ACL and EMNLP counting long papers only or long and short, ICLR 2026 total submissions) were settled.
 Every conference currently on the front page has some. No usable figures were found for PLOS, NVMSA.
 
 ## Adding or updating a conference
