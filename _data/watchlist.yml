@@ -185,15 +185,16 @@
   cfp: https://conferences.sigcomm.org/hotnets/
   sub: [ NET ]
   status: >
-    As of 2026-11-20: no HotNets 2027 CFP or site (2026's deadline was 2026-07-16 AoE).
+    As of 2026-11-29: no HotNets 2027 CFP or site on conferences.sigcomm.org (latest
+    indexed is hotnets/2026/cfp.html).
 
 - name: BigData
   ccfddl: bigdata
   cfp: https://bigdataieee.org/
   sub: [ DB ]
   status: >
-    As of 2026-11-20: no BigData 2027 CFP, venue or site on bigdataieee.org (2026 closed
-    2026-08-21).
+    As of 2026-11-29: no IEEE BigData 2027 CFP, venue or site on bigdataieee.org (only
+    BigData2026, Phoenix, Dec 14-17, 2026).
 
 - name: NSDI
   ccfddl: nsdi
@@ -240,8 +241,9 @@
   cfp: https://edbticdt2027.github.io/
   sub: [ DB ]
   status: >
-    As of 2026-11-20: no EDBT/ICDT 2028 CFP, host or site (2027's cycle 1 was
-    2026-02-04).
+    As of 2026-11-29: no EDBT/ICDT 2028 CFP, host or site (no
+    edbticdt2028/edbticdt2028.github.io or edbt2028 repo; edbticdt2027 repo, updated
+    2026-11-23, has no 2028 mention; search finds nothing).
 
 - name: EMSOFT
   ccfddl: emsoft
@@ -297,7 +299,8 @@
   cfp: https://www.cidrdb.org/
   sub: [ DB ]
   status: >
-    As of 2026-11-20: no CIDR 2028 site or CFP (2027 closed 2026-08-04).
+    As of 2026-11-29: no CIDR 2028 site or CFP on cidrdb.org (latest is cidr2027,
+    Amsterdam, Jan 24-27, 2027).
 
 - name: NVMSA
   ccfddl: null
@@ -372,17 +375,10 @@
   cfp: https://icde2027.github.io/
   sub: [ DB ]
   status: >
-    As of 2026-11-20: no ICDE 2028 site, repo or CFP; ICDE 2027 site only mentions a
-    Round 1 of ICDE 2028 without a date.
-
-- name: SIGMOD
-  ccfddl: sigmod
-  cfp: https://sigmod.org/
-  sub: [ DB ]
-  status: >
-    As of 2026-11-20: no SIGMOD 2028 site or call yet (searched sigmod.org,
-    2028.sigmod.org, sigmodconf.hosting.acm.org); venue reportedly Seoul (Wikipedia,
-    unofficial). Round 1 has recently been mid-January.
+    As of 2026-11-29: no ICDE 2028 site, repo or CFP. icde2027/icde2027.github.io (last
+    commit 2026-11-26) only says rejected papers 'can be submitted again in Round 1 of
+    ICDE 2028' (no date); no icde2028/* GitHub repo; searches find no 2028 call or
+    venue.
 
 - name: MLSys
   ccfddl: mlsys

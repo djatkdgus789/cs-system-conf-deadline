@@ -82,7 +82,7 @@
   timezone: AoE
   notification: "2026-12-09"
   place: Atlanta, GA, USA
-  date: June 7-11, 2027
+  date: June 7-10, 2027
   sub: [ SYS ]
   note: Second of three rounds; held as part of ACM FCRC 2027. The summer round has closed.
 
@@ -192,7 +192,7 @@
   timezone: AoE
   notification: "2027-03-10"
   place: Atlanta, GA, USA
-  date: June 7-11, 2027
+  date: June 7-10, 2027
   sub: [ SYS ]
   note: Last of three rounds; held as part of ACM FCRC 2027.
 
@@ -393,6 +393,7 @@
   place: Dallas-Fort Worth, TX, USA
   date: May 24-27, 2027
   sub: [ HPC ]
+  note: Trackers list an extension to abstract 12-01 / paper 12-08; the official call still shows 11-24 / 12-01, so the earlier dates stay.
 
 - title: ICS
   year: 2027
@@ -404,7 +405,7 @@
   timezone: AoE
   notification: "2027-03-12"
   place: Atlanta, GA, USA
-  date: June 5-11, 2027
+  date: June 5-8, 2027
   sub: [ HPC, ARCH ]
   note: Single submission cycle, held as part of ACM FCRC 2027. Final decisions shown; early rejects 2027-02-11.
 
@@ -461,7 +462,7 @@
   timezone: AoE
   notification: "2027-01-19"
   place: Huntington Beach, CA, USA
-  date: June 13-19, 2027
+  date: June 13-18, 2027
   sub: [ DB ]
   note: Last of four quarterly rounds for SIGMOD 2027. First decision (accept/reject/revise) shown; revisions due 2027-02-19, final decision 2027-03-12.
 
@@ -529,7 +530,7 @@
   timezone: AoE
   notification: "2027-02-08"
   place: Huntington Beach, CA, USA
-  date: June 13-19, 2027
+  date: June 13-18, 2027
   sub: [ DB ]
   note: Initial notification shown; final notification after revision 2027-03-01.
 
