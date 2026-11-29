@@ -148,7 +148,8 @@ NO_ESTIMATE = {"NAACL": "held irregularly (2024, 2025, 2027); the next edition i
 
 
 # Zone names the dataset uses that are not IANA names or our own aliases.
-DATASET_ZONES = {"PT": "America/Los_Angeles", "ET": "America/New_York", "CT": "America/Chicago"}
+DATASET_ZONES = {"PT": "America/Los_Angeles", "ET": "America/New_York", "CT": "America/Chicago",
+                 "UTC+0": "UTC", "UTC-0": "UTC"}
 
 
 def last_closed_edition(series: dict, now: datetime) -> dict | None:

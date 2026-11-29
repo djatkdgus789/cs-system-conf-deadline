@@ -3,6 +3,11 @@
 Countdowns to computer **systems**, **architecture**, **ML systems**, **HPC**, **database**,
 **networking** and **AI** conference deadlines.
 
+Under the title, a timeline shows every open deadline at a glance: one row per category,
+today at the left edge, a filled dot for a deadline from a published CFP and a hollow dot for an
+expected one. It follows the subject filter and the "Show expected deadlines" box, offers 3, 6 or
+12 months, names each dot on hover, and scrolls to the entry on click.
+
 Built on [ai-deadlines](https://github.com/abhshkdz/ai-deadlines) by
 [abhshkdz](https://github.com/abhshkdz), via the
 [KAIST CASYS fork](https://github.com/casys-kaist/casys-kaist.github.io). The site machinery is

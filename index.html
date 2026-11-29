@@ -16,6 +16,21 @@
                     {{ site.title }} 
                   </h1>
                 </div>
+                <div class="col-12 timeline-block">
+                  <div class="tl-head">
+                    <div class="acc-legend tl-legend">
+                      <span><span class="tl-key"></span>Deadline (CFP out)</span>
+                      <span><span class="tl-key tl-key-expected"></span>Expected</span>
+                    </div>
+                    <div class="tl-range" role="group" aria-label="Timeline range">
+                      <button type="button" data-months="3">3 months</button>
+                      <button type="button" data-months="6">6 months</button>
+                      <button type="button" data-months="12">12 months</button>
+                    </div>
+                  </div>
+                  <div id="timeline-chart"></div>
+                  <div id="timeline-caption" class="tl-caption"></div>
+                </div>
                 <div class="meta col-12">
                   {{ site.description }}.
                   To add/edit a conference, <a target="_blank" href="//github.com/{{ site.github_username }}/{{ site.github_repo }}">send in a pull request</a>.
@@ -285,6 +300,21 @@
         applyExpectedToggle();
 
         {% include handle_url_retrieval.js %}
+
+        // Timeline at the top: every entry on the page, real and expected.
+        var TIMELINE = [
+          {% for conf in all_conferences %}{% if conf.deadline != "TBA" %}{ id: {{ conf.id | jsonify }}, title: {{ conf.title | jsonify }}, year: {{ conf.year | jsonify }}, deadline: {{ conf.deadline | jsonify }}, timezone: {{ conf.timezone | default: "America/New_York" | jsonify }}, sub: {{ conf.sub | first | jsonify }}, expected: {% if conf.expected %}true{% else %}false{% endif %} },
+          {% endif %}{% endfor %}
+        ];
+        var TIMELINE_SUBS = {{ site.data.types | map: "sub" | jsonify }};
+        var TIMELINE_COLORS = { {% for t in site.data.types %}{{ t.sub | jsonify }}: {{ t.color | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %} };
+        {% include timeline.js %}
+        setupTimeline();
+        var tlResize;
+        $(window).on("resize", function () {
+          clearTimeout(tlResize);
+          tlResize = setTimeout(drawTimeline, 150);
+        });
 
         // Event handler on sub badge click
         $('.conf-sub').click(function (e) {

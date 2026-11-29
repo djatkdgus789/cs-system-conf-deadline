@@ -15,6 +15,10 @@ function addUtcTimeZones() {
 
   // AoE (Anywhere on Earth) is equivalent to UTC-12.
   moment.tz.link("Etc/GMT+12|AoE");
+  // The loop's offset-0 link points at "Etc/GMT+0", which the packed data
+  // lacks; map both spellings of a zero offset to UTC directly.
+  moment.tz.link("Etc/UTC|UTC+0");
+  moment.tz.link("Etc/UTC|UTC-0");
   // PST is not in the IANA database; alias to fixed UTC-8 to match the literal name.
   // (For DST-aware Pacific Time, use "America/Los_Angeles" in the YAML.)
   moment.tz.link("Etc/GMT+8|PST");
