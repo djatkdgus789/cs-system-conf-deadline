@@ -160,3 +160,46 @@ SIGCOMM:     { core: "A*", csrankings: main, kiise: 최우수, bk21: 4 }
 IMC:         { core: "A",  csrankings: main, kiise: 우수, bk21: 2 }
 CoNEXT:      { core: "A",  kiise: 최우수, bk21: 3 }
 HotNets:     { core: "National: USA" }
+
+# -------------------------------------------------------------------- AI ----
+
+NeurIPS:
+  core: "A*"
+  csrankings: main
+  kiise: 최우수
+  bk21: 4
+  note: KIISE lists oral, spotlight and poster papers all as 최우수. The BK21 list scores regular papers 4 and spotlight papers 2.
+ICML:        { core: "A*", csrankings: main, kiise: 최우수, bk21: 4 }
+ICLR:
+  core: "A*"
+  csrankings: main
+  kiise: 최우수
+  note: ICLR is not on the 2018 BK21 list, so it has no BK21 score.
+CVPR:
+  core: "A*"
+  csrankings: main
+  kiise: 최우수
+  bk21: 4
+  note: The BK21 list scores regular papers 4 and spotlight papers 2.
+ICCV:
+  core: "A*"
+  csrankings: main
+  kiise: 최우수
+  bk21: 4
+  note: Held in odd years. The BK21 list scores regular papers 4 and spotlight papers 2.
+ECCV:
+  core: "A*"
+  csrankings: main
+  kiise: 최우수
+  bk21: 2
+  note: Held in even years. The BK21 list scores regular papers 2 and spotlight papers 1.
+ACL:         { core: "A*", csrankings: main, kiise: 최우수, bk21: 4 }
+EMNLP:       { core: "A*", csrankings: main, kiise: 최우수, bk21: 3 }
+NAACL:
+  core: "A"
+  csrankings: main
+  kiise: 최우수
+  bk21: 2
+  note: KIISE lists NAACL Findings separately, as 우수.
+AAAI:        { core: "A*", csrankings: main, kiise: 최우수, bk21: 4 }
+IJCAI:       { core: "A*", csrankings: main, kiise: 우수, bk21: 4 }

@@ -50,10 +50,42 @@
 #                              2023 and 2024 (IEEE front matter), SOSP 2025
 #                              (official accepted list), ICDE 2024 (PC chair)
 #
+# AI conferences (NeurIPS, ICML, ICLR, CVPR, ICCV, ECCV, ACL, EMNLP, NAACL,
+# AAAI, IJCAI), added 2026-11-29 from the same two datasets. Where they
+# disagreed, a row citing an official document (fact sheet, proceedings
+# front matter, the organizers' blog) won over one without; where both cited
+# the official document, the ccf-deadlines row was kept, because it records
+# the document's totals: ACL and EMNLP 2021-2025 count long and short main-
+# conference papers (csconferences counted long papers only), and ICLR 2026
+# counts all 19,525 submissions. ACL and EMNLP before 2021 come only from
+# csconferences and may count differently, so read that step with care.
+#
 # Acceptance counts are public; submission counts often are not, and different
 # documents count withdrawn and desk-rejected papers differently. Treat a few
 # percent of disagreement between sources as normal.
 
+AAAI:
+  - { year: 2017, submitted: 2590, accepted: 634 }
+  - { year: 2018, submitted: 3800, accepted: 934 }
+  - { year: 2019, submitted: 7095, accepted: 1146 }
+  - { year: 2020, submitted: 7737, accepted: 1596 }
+  - { year: 2021, submitted: 7911, accepted: 1692 }
+  - { year: 2022, submitted: 9020, accepted: 1349 }
+  - { year: 2023, submitted: 8777, accepted: 1721 }
+  - { year: 2024, submitted: 9862, accepted: 2342, source: "https://github.com/lixin4ever/Conference-Acceptance-Rate" }
+  - { year: 2025, submitted: 12957, accepted: 3032, source: "https://csconfstats.xoveexu.com/" }
+  - { year: 2026, submitted: 23680, accepted: 4167, source: "https://csconfstats.xoveexu.com/" }
+ACL:
+  - { year: 2017, submitted: 751, accepted: 195 }
+  - { year: 2018, submitted: 1018, accepted: 256 }
+  - { year: 2019, submitted: 1739, accepted: 660, source: "https://aclanthology.org/volumes/P19-1/" }
+  - { year: 2020, submitted: 2248, accepted: 571 }
+  - { year: 2021, submitted: 3350, accepted: 710, source: "https://aclanthology.org/2021.acl-long.0.pdf" }
+  - { year: 2022, submitted: 3378, accepted: 701, source: "https://aclanthology.org/2022.acl-long.0.pdf" }
+  - { year: 2023, submitted: 4864, accepted: 1074, source: "https://aclanthology.org/2023.acl-long.0.pdf" }
+  - { year: 2024, submitted: 4407, accepted: 940, source: "https://aclanthology.org/2024.acl-long.0.pdf" }
+  - { year: 2025, submitted: 8360, accepted: 1699, source: "https://aclanthology.org/2025.acl-long.0.pdf" }
+  - { year: 2026, submitted: 12148, accepted: 2296, source: "https://aclanthology.org/2026.acl-long.0.pdf" }
 APSys:
   - { year: 2017, submitted: 51, accepted: 27, source: "https://dl.acm.org/conference/apsys/proceedings" }
   - { year: 2018, submitted: 48, accepted: 18, source: "https://dl.acm.org/conference/apsys/proceedings" }
@@ -125,6 +157,17 @@ CoNEXT:
   - { year: 2023, submitted: 157, accepted: 29, source: "https://www.sigcomm.org/events/conext-conference" }
   - { year: 2024, submitted: 184, accepted: 28, source: "https://dl.acm.org/action/showFmPdf?doi=10.1145/3680121" }
   - { year: 2025, submitted: 175, accepted: 38, source: "https://dl.acm.org/doi/proceedings/10.1145/3765515" }
+CVPR:
+  - { year: 2017, submitted: 2620, accepted: 783 }
+  - { year: 2018, submitted: 3303, accepted: 979 }
+  - { year: 2019, submitted: 5160, accepted: 1294 }
+  - { year: 2020, submitted: 6656, accepted: 1470 }
+  - { year: 2021, submitted: 7093, accepted: 1661, source: "https://ieeexplore.ieee.org/document/9577391" }
+  - { year: 2022, submitted: 8161, accepted: 2067 }
+  - { year: 2023, submitted: 9155, accepted: 2359, source: "https://cvpr.thecvf.com/Conferences/2023/AcceptedPapers" }
+  - { year: 2024, submitted: 11532, accepted: 2719, source: "https://media.eventhosts.cc/Conferences/CVPR2024/CVPR_main_conf_2024.pdf" }
+  - { year: 2025, submitted: 13008, accepted: 2878, source: "https://media.eventhosts.cc/Conferences/CVPR2025/CVPR_main_conf_2025.pdf" }
+  - { year: 2026, submitted: 16092, accepted: 4089, source: "https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf" }
 DAC:
   - { year: 2018, submitted: 691, accepted: 168, source: "https://www.businesswire.com/news/home/20180730005544/en" }
   - { year: 2019, submitted: 1068, accepted: 202, source: "https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3316781" }
@@ -166,11 +209,28 @@ DSN:
   - { year: 2024, submitted: 204, accepted: 42, source: "https://www.dependability.org/?page_id=808" }
   - { year: 2025, submitted: 277, accepted: 56, source: "https://www.dependability.org/?page_id=808" }
   - { year: 2026, submitted: 329, accepted: 65, source: "https://www.dependability.org/?page_id=808" }
+ECCV:
+  - { year: 2018, submitted: 2439, accepted: 776 }
+  - { year: 2020, submitted: 5150, accepted: 1360 }
+  - { year: 2022, submitted: 5804, accepted: 1645, source: "https://eccv2022.ecva.net/files/2021/12/ECCV_2022_MainConference_ProgramGuide_Final_full.pdf" }
+  - { year: 2024, submitted: 8585, accepted: 2387, source: "https://eccv2024.ecva.net/media/eccv-2024/Slides/2822.pdf" }
+  - { year: 2026, submitted: 10473, accepted: 2834, source: "https://link.springer.com/content/pdf/bfm:978-3-032-36984-0/1" }
 EDBT:
   - { year: 2017, submitted: 168, accepted: 37, source: "https://openproceedings.org/2017/conf/edbt/frontmatter.pdf" }
   - { year: 2018, submitted: 142, accepted: 35, source: "https://openproceedings.org/2018/conf/edbt/frontmatter.pdf" }
   - { year: 2020, submitted: 151, accepted: 30, source: "https://openproceedings.org/2020/conf/edbt/frontmatter.pdf" }
   - { year: 2021, submitted: 108, accepted: 27, source: "https://openproceedings.org/2021/conf/edbt/frontmatter.pdf" }
+EMNLP:
+  - { year: 2017, submitted: 836, accepted: 216, source: "https://aclweb.org/aclwiki/Conference_acceptance_rates" }
+  - { year: 2018, submitted: 1376, accepted: 351, source: "https://aclweb.org/aclwiki/Conference_acceptance_rates" }
+  - { year: 2019, submitted: 1813, accepted: 465, source: "https://aclanthology.org/D19-1.pdf" }
+  - { year: 2020, submitted: 2455, accepted: 602, source: "https://aclweb.org/aclwiki/Conference_acceptance_rates" }
+  - { year: 2021, submitted: 3734, accepted: 846, source: "https://aclanthology.org/2021.emnlp-main.0.pdf" }
+  - { year: 2022, submitted: 4190, accepted: 829, source: "https://aclanthology.org/2022.findings-emnlp.0.pdf" }
+  - { year: 2023, submitted: 4909, accepted: 1047, source: "https://aclanthology.org/2023.emnlp-main.0.pdf" }
+  - { year: 2024, submitted: 6105, accepted: 1271, source: "https://aclanthology.org/2024.emnlp-main.0.pdf" }
+  - { year: 2025, submitted: 8174, accepted: 1811, source: "https://aclanthology.org/2025.emnlp-main.0.pdf" }
+  - { year: 2026, submitted: 14206, accepted: 2626, source: "https://aclanthology.org/2026.emnlp-main.0.pdf" }
 EMSOFT:
   - { year: 2020, submitted: 138, accepted: 35, source: "https://sigbed.org/2020/12/04/emsoft-2020-pc-chairs-report/" }
   - { year: 2023, submitted: 90, accepted: 21, source: "https://sigbed.org/2023/10/16/emsoft23-report/" }
@@ -277,6 +337,12 @@ ICCAD:
   - { year: 2024, submitted: 802, accepted: 195, source: "https://confcats-event-sessions.s3.amazonaws.com/iccad24/uploads/ICCAD_2024_Program_Final.pdf" }
   - { year: 2025, submitted: 1078, accepted: 266, source: "https://confcats-event-sessions.s3.us-east-1.amazonaws.com/iccad25/uploads/ICCAD_2025_Program_v8.pdf" }
   - { year: 2026, submitted: 1465, accepted: 371, source: "https://iccad2026.hotcrp.com/" }
+ICCV:
+  - { year: 2017, submitted: 2143, accepted: 621 }
+  - { year: 2019, submitted: 4303, accepted: 1076 }
+  - { year: 2021, submitted: 6152, accepted: 1612, source: "https://ieeexplore.ieee.org/document/9710682" }
+  - { year: 2023, submitted: 8260, accepted: 2161, source: "https://iccv2023.thecvf.com/telechargements/fichiers/1695875157.iccv.2023.main.conference.program.guide.pdf" }
+  - { year: 2025, submitted: 11239, accepted: 2701, source: "https://media.eventhosts.cc/Conferences/ICCV2025/iccv25_main_program.pdf" }
 ICDCS:
   - { year: 2018, submitted: 378, accepted: 78, source: "https://icdcs2018.ocg.at//wp-content/uploads/2018/06/ICDCS2018-Program_web.pdf" }
 ICDE:
@@ -288,6 +354,28 @@ ICDE:
   - { year: 2023, submitted: 748, accepted: 229 }
   - { year: 2024, submitted: 1480, accepted: 376 }
   - { year: 2025, submitted: 1518, accepted: 300, source: "https://csconfstats.xoveexu.com/conferences/icde/2025/" }
+ICLR:
+  - { year: 2017, submitted: 507, accepted: 198 }
+  - { year: 2018, submitted: 981, accepted: 314 }
+  - { year: 2019, submitted: 1591, accepted: 500 }
+  - { year: 2020, submitted: 2594, accepted: 687 }
+  - { year: 2021, submitted: 2997, accepted: 860, source: "https://iclr-conf.medium.com/the-iclr-2021-reviewing-process-and-accepted-papers-7dc65002668e" }
+  - { year: 2022, submitted: 3391, accepted: 1095, source: "https://iclr.cc/media/Press/ICLR_2022_Fact_Sheet.pdf" }
+  - { year: 2023, submitted: 4938, accepted: 1574, source: "https://media.iclr.cc/Conferences/ICLR2023/ICLR2023-Fact_Sheet.pdf" }
+  - { year: 2024, submitted: 7262, accepted: 2260, source: "https://media.iclr.cc/Conferences/ICLR2024/ICLR2024-Fact_Sheet.pdf" }
+  - { year: 2025, submitted: 11603, accepted: 3704, source: "https://media.iclr.cc/Conferences/ICLR2025/ICLR2025_Fact_Sheet.pdf" }
+  - { year: 2026, submitted: 19525, accepted: 5355, source: "https://blog.iclr.cc/2026/03/31/a-retrospective-on-the-iclr-2026-review-process/" }
+ICML:
+  - { year: 2017, submitted: 1676, accepted: 434 }
+  - { year: 2018, submitted: 2473, accepted: 621 }
+  - { year: 2019, submitted: 3424, accepted: 773 }
+  - { year: 2020, submitted: 4990, accepted: 1088 }
+  - { year: 2021, submitted: 5513, accepted: 1184 }
+  - { year: 2022, submitted: 5630, accepted: 1235 }
+  - { year: 2023, submitted: 6538, accepted: 1827, source: "https://github.com/lixin4ever/Conference-Acceptance-Rate" }
+  - { year: 2024, submitted: 9473, accepted: 2610, source: "https://media.icml.cc/Conferences/ICML2024/ICML2024_Fact_Sheet.pdf" }
+  - { year: 2025, submitted: 12107, accepted: 3260, source: "https://media.icml.cc/Conferences/ICML2025/ICML2025_Fact_Sheet.pdf" }
+  - { year: 2026, submitted: 24661, accepted: 6552, source: "https://media.icml.cc/Conferences/ICML2026/ICML2026_Fact_Sheet.pdf" }
 ICPE:
   - { year: 2017, submitted: 65, accepted: 22, source: "https://github.com/eitanf/sysconf/blob/master/data/conf/ICPE.json" }
   - { year: 2018, submitted: 59, accepted: 14, source: "https://dl.acm.org/doi/proceedings/10.1145/3184407" }
@@ -314,6 +402,16 @@ IISWC:
   - { year: 2021, submitted: 48, accepted: 19, source: "https://engineering.purdue.edu/IISWC2021/" }
   - { year: 2022, submitted: 48, accepted: 23, source: "https://iiswc22.hotcrp.com/" }
   - { year: 2025, submitted: 91, accepted: 38, source: "https://iiswc2025.hotcrp.com/" }
+IJCAI:
+  - { year: 2017, submitted: 2540, accepted: 660 }
+  - { year: 2018, submitted: 3470, accepted: 711 }
+  - { year: 2019, submitted: 4752, accepted: 850 }
+  - { year: 2020, submitted: 5680, accepted: 704 }
+  - { year: 2021, submitted: 4204, accepted: 587, source: "https://ijcai-21.org/opening-and-closing-ceremonies/index.html" }
+  - { year: 2022, submitted: 4537, accepted: 679, source: "https://www.ijcai.org/proceedings/2022/preface.pdf" }
+  - { year: 2023, submitted: 4566, accepted: 643, source: "https://2025.ijcai.org/video-recording/?id=1" }
+  - { year: 2024, submitted: 5651, accepted: 791, source: "https://2025.ijcai.org/video-recording/?id=1" }
+  - { year: 2025, submitted: 5806, accepted: 1023, source: "https://2025.ijcai.org/video-recording/?id=1" }
 IMC:
   - { year: 2017, submitted: 100, accepted: 28, source: "https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3131365" }
   - { year: 2019, submitted: 118, accepted: 39, source: "https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3355369" }
@@ -380,6 +478,19 @@ MMSys:
   - { year: 2024, submitted: 56, accepted: 22, source: "https://acmmmsys.org/" }
   - { year: 2025, submitted: 79, accepted: 19, source: "https://dl.acm.org/doi/proceedings/10.1145/3712676#acceptance-rates" }
   - { year: 2026, submitted: 94, accepted: 24, source: "https://acmmmsys.org/" }
+NAACL:
+  - { year: 2021, submitted: 1797, accepted: 477, source: "https://aclanthology.org/2021.naacl-main.0.pdf" }
+  - { year: 2024, submitted: 2434, accepted: 565, source: "https://aclanthology.org/2024.naacl-long.0.pdf" }
+NeurIPS:
+  - { year: 2017, submitted: 3240, accepted: 678 }
+  - { year: 2018, submitted: 4856, accepted: 1011 }
+  - { year: 2019, submitted: 6743, accepted: 1428 }
+  - { year: 2020, submitted: 9454, accepted: 1900 }
+  - { year: 2021, submitted: 9122, accepted: 2334, source: "https://neurips.cc/media/Press/NeurIPS_2021-Fact_Sheet.pdf" }
+  - { year: 2022, submitted: 10411, accepted: 2672, source: "https://blog.neurips.cc/2023/12/09/reflections-on-the-neurips-2023-ethics-review-process/" }
+  - { year: 2023, submitted: 12343, accepted: 3218, source: "https://media.neurips.cc/Conferences/NeurIPS2023/NeurIPS2023-Fact_Sheet.pdf" }
+  - { year: 2024, submitted: 15671, accepted: 4037, source: "https://media.neurips.cc/Conferences/NeurIPS2024/NeurIPS2024-Fact_Sheet.pdf" }
+  - { year: 2025, submitted: 21575, accepted: 5290, source: "https://blog.neurips.cc/2025/09/30/reflections-on-the-2025-review-process-from-the-program-committee-chairs/" }
 NSDI:
   - { year: 2017, submitted: 255, accepted: 46 }
   - { year: 2018, submitted: 259, accepted: 40 }

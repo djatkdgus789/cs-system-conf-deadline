@@ -61,9 +61,9 @@ def main() -> None:
     print(f"\n{len(rows)} upcoming deadline(s)")
 
 
-ORDER = ["SYS", "ARCH", "MLSYS", "HPC", "DB", "NET"]
+ORDER = ["SYS", "ARCH", "MLSYS", "HPC", "DB", "NET", "AI"]
 NAMES = {"SYS": "System", "ARCH": "Architecture", "MLSYS": "ML System",
-         "HPC": "HPC", "DB": "Database", "NET": "Network"}
+         "HPC": "HPC", "DB": "Database", "NET": "Network", "AI": "AI"}
 
 
 def load_rankings() -> dict:

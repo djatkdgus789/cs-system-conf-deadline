@@ -27,6 +27,10 @@
   sub: NET
   color: "#341f97"
 
+- name: AI
+  sub: AI
+  color: "#00a3a3"
+
 - name: To be determined
   sub: TBD
   color: "#576574"
