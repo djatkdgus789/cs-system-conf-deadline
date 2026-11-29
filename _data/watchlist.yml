@@ -89,7 +89,7 @@
   cfp: https://www.microarch.org/
   sub: [ ARCH, SYS ]
   status: >
-    As of 2026-11-20: Unchanged: MICRO-59 (Athens) done; no MICRO 2027 (60th) venue,
+    As of 2026-11-29: Unchanged: MICRO-59 (Athens) done; no MICRO 2027 (60th) venue,
     site or CFP on microarch.org.
 
 - name: ASPLOS
@@ -97,15 +97,16 @@
   cfp: https://www.asplos-conference.org/
   sub: [ ARCH, SYS ]
   status: >
-    As of 2026-11-20: Both ASPLOS 2027 cycles closed. No ASPLOS 2028 page, venue or CFP
-    on asplos-conference.org.
+    As of 2026-11-29: No ASPLOS 2028 page, venue or CFP. New: a recent SIGARCH blog post
+    says ASPLOS 2028 reverts to a single annual submission deadline (date not given), so
+    do not assume the April/September two-cycle pattern.
 
 - name: HPCA
   ccfddl: hpca
   cfp: https://hpca-conf.org/
   sub: [ ARCH ]
   status: >
-    As of 2026-11-20: HPCA 2027 closed 2026-07-31 (notification 2026-11-06). No HPCA
+    As of 2026-11-29: HPCA 2027 closed 2026-07-31 (notification 2026-11-06). No HPCA
     2028 venue or CFP.
 
 - name: PACT
@@ -113,36 +114,35 @@
   cfp: https://pactconf.org/
   sub: [ ARCH ]
   status: >
-    As of 2026-11-20: PACT 2027 will be in Tokyo (PACT 2026 site source
-    pact2026/pact2026.github.io, _includes/index_news.html: 'From Chicago to Tokyo—we
-    look forward to seeing you at PACT 2027!'). No PACT 2027 site, dates or CFP (no
-    pact2027/pact2027.github.io repo).
+    As of 2026-11-29: Unchanged: PACT 2027 will be in Tokyo (per PACT 2026 site source);
+    no PACT 2027 site, dates or CFP (no pact2027 GitHub repo; nothing on pactconf.org or
+    SIGARCH calls).
 
 - name: IISWC
   ccfddl: iiswc
   cfp: https://iiswc.org/
   sub: [ ARCH ]
   status: >
-    As of 2026-11-20: Unchanged: IISWC 2026 (Boulder) done; no IISWC 2027 site or CFP on
-    iiswc.org.
+    As of 2026-11-29: Unchanged: IISWC 2026 (Boulder) done; no IISWC 2027 site or CFP on
+    iiswc.org, SIGARCH or TCCA.
 
 - name: SC
   ccfddl: sc
   cfp: https://supercomputing.org/
   sub: [ HPC ]
   status: >
-    As of 2026-11-20: SC27 site is live: sc27.supercomputing.org/program/ gives Nov
-    14-19, 2027 and tech program co-chairs (Devesh Tiwari, Miwako Tsuji) and links a
-    Contributed Program 'Dates & Deadlines' section, but no technical-papers deadline is
-    published/indexed yet (SC26's was 2026-04-08). Denver location only from trade-show
-    listings. Recheck sc27.supercomputing.org/program/papers/.
+    As of 2026-11-29: SC27 site live (Denver, Colorado Convention Center, Nov 14-19,
+    2027; official Denver page now indexed), but no technical-papers call or deadline
+    published/indexed; only Student Volunteer dates (apps open Dec 2026, close
+    2027-03-19). SC calls usually open ~March. Recheck
+    sc27.supercomputing.org/program/papers/.
 
 - name: PPoPP
   ccfddl: ppopp
   cfp: https://ppopp-conference.org/
   sub: [ HPC, ARCH ]
   status: >
-    As of 2026-11-20: PPoPP 2027 closed 2026-08-03. No PPoPP 2028 CFP
+    As of 2026-11-29: PPoPP 2027 closed 2026-08-03. No PPoPP 2028 CFP
     (ppopp28.sigplan.org not indexed).
 
 - name: ICPP
@@ -150,26 +150,29 @@
   cfp: https://www.icpp-conf.org/
   sub: [ HPC ]
   status: >
-    As of 2026-11-20: Unchanged: site source icpp2027/icpp2027.github.io (last commit
-    2026-09-23) still says 'Call for Papers, coming soon!' (56th, Sapporo, Japan, Sep
-    13-17, 2027). No deadlines.
+    As of 2026-11-29: Unchanged: site source icpp2027/icpp2027.github.io (last commit
+    2026-09-23) still says 'Call for Papers, coming soon!' (56th, Sapporo, Sep 13-17,
+    2027). No deadlines.
 
 - name: CLUSTER
   ccfddl: cluster
   cfp: https://clustercomp.org/
   sub: [ HPC ]
   status: >
-    As of 2026-11-20: Unchanged: no clustercomp.org/2027 page, venue or CFP (CLUSTER
-    2026 Alexandria, VA done).
+    As of 2026-11-29: No clustercomp.org/2027 page, venue or CFP: site source
+    ieeecluster/ieeecluster.github.io (last commit 2026-09-23) has no 2027 directory
+    (only a 'CLUSTER 2027 Presentation' slot in the 2026 program). Recheck that repo for
+    a 2027/ directory.
 
 - name: Euro-Par
   ccfddl: europar
   cfp: https://www.euro-par.org/
   sub: [ HPC ]
   status: >
-    As of 2026-11-20: Unchanged: 2027.euro-par.org (33rd, Groningen, Aug 23-27, 2027)
-    has Home/About/Format/Committees pages only; no call for papers or deadlines (the
-    2026 CFP went out on hpc-announce in Dec 2025).
+    As of 2026-11-29: Unchanged: 2027.euro-par.org (33rd, Groningen, Aug 23-27, 2027)
+    has About/Format/Committees pages only; no call for papers, workshops call or
+    deadlines (the 2026 workshop call went to hpc-announce in Nov-Dec 2025, the paper
+    CFP in Jan 2026).
 
 - name: EuroMLSys
   ccfddl: null
@@ -219,22 +222,23 @@
   cfp: https://www.date-conference.com/
   sub: [ ARCH ]
   status: >
-    As of 2026-11-20: DATE 2027 closed 2026-09. No DATE 2028 CFP on date-conference.com
-    (the DATE 2027 call PDF was posted in April 2026).
+    As of 2026-11-29: DATE 2027 closed 2026-09. No DATE 2028 CFP on date-conference.com
+    (the DATE 2027 call PDF appeared in April 2026).
 
 - name: FPGA
   ccfddl: fpga
   cfp: https://www.isfpga.org/
   sub: [ ARCH ]
   status: >
-    As of 2026-11-20: FPGA 2027 closed 2026-10-08. No FPGA 2028 CFP.
+    As of 2026-11-29: FPGA 2027 closed 2026-10-08 (decisions 2026-12-08). No FPGA 2028
+    CFP.
 
 - name: IPDPS
   ccfddl: ipdps
   cfp: https://www.ipdps.org/
   sub: [ HPC ]
   status: >
-    As of 2026-11-20: IPDPS 2027 closed 2026-10-08. ipdps.org/future-hosts.html still
+    As of 2026-11-29: IPDPS 2027 closed 2026-10-08. ipdps.org/future-hosts.html still
     invites EOIs to host IPDPS 2028 (outside the US); no host or CFP.
 
 - name: EDBT
@@ -293,16 +297,17 @@
   cfp: https://iccad.com/
   sub: [ ARCH ]
   status: >
-    As of 2026-11-20: ICCAD 2026 (San Jose, Nov 8-12) just ended. No ICCAD 2027 page on
-    iccad.com (ignore easychair ICCAD'27 / iccad-conf.com, different conferences).
+    As of 2026-11-29: Unchanged: no ICCAD 2027 page on iccad.com (latest iccad.com/2026,
+    San Jose, Nov 8-12, 2026). Ignore easychair ICCAD'27 / iccad-conf.com (different
+    conferences).
 
 - name: ISLPED
   ccfddl: null
   cfp: https://www.islped.org/
   sub: [ ARCH ]
   status: >
-    As of 2026-11-20: Unchanged: no islped.org/2027 page, venue or call. The 2026 CfP
-    was released 2026-01-04, so expect the 2027 call around Dec 2026-Jan 2027.
+    As of 2026-11-29: Unchanged: no islped.org/2027 page, venue or call. The 2026 CfP
+    was released 2026-01-04, so the 2027 call is plausible Dec 2026-Jan 2027.
 
 - name: CIDR
   ccfddl: cidr
@@ -317,9 +322,8 @@
   cfp: https://www.nvmsa.org/
   sub: [ ARCH ]
   status: >
-    As of 2026-11-20: Unchanged: NVMSA 2026 (Qingdao) done; no NVMSA 2027 site (no
-    nvmsa2027/nvmsa2027.github.io repo; nvmsa2026 repo untouched since 2026-08-12) or
-    CFP.
+    As of 2026-11-29: Unchanged: NVMSA 2026 (Qingdao) done; no NVMSA 2027 site (no
+    nvmsa2027 repo; nvmsa2026 repo untouched since 2026-08-12) or CFP.
 
 - name: HotStorage
   ccfddl: hotstorage
@@ -349,18 +353,19 @@
   cfp: https://www.sigarch.org/call-contributions/
   sub: [ ARCH, HPC ]
   status: >
-    As of 2026-11-20: No GPGPU 2027 call (no SIGARCH/hpc-announce/ieeetcca posting); no
-    MoCALabUCM/gpgpu2027 repo (gpgpu2026 repo untouched since 2026-03-17). ASPLOS 2027
-    (Heraklion, Apr 11-15) workshop notifications are due today, 2026-11-20, no
-    accepted-workshop list yet; GPGPU also not listed on the PPoPP/HPCA 2027 (Salt Lake
-    City, Mar 20-24) workshop pages. Recheck MoCALabUCM/gpgpu2027.
+    As of 2026-11-29: No GPGPU 2027 call (no SIGARCH/hpc-announce/ieeetcca posting, no
+    MoCALabUCM/gpgpu2027 repo). ASPLOS 2027 (Heraklion, Apr 11-15; workshops Apr 11-12)
+    workshop decisions were due 2026-11-20 but no accepted-workshop list is indexed yet;
+    GPGPU not seen on HPCA/PPoPP 2027 (Salt Lake City, Mar 20-24) workshop listings
+    either. Recheck asplos-conference.org/asplos2027 workshops page and
+    MoCALabUCM/gpgpu2027.
 
 - name: ISCA
   ccfddl: isca
   cfp: https://iscaconf.org/
   sub: [ ARCH, SYS ]
   status: >
-    As of 2026-11-20: ISCA 2027 (Atlanta, FCRC) main track closed 2026-11-16 (industry
+    As of 2026-11-29: ISCA 2027 (Atlanta, FCRC) main track closed 2026-11-16 (industry
     track 2026-12-13). No ISCA 2028 venue or call.
 
 - name: DAC
@@ -368,9 +373,9 @@
   cfp: https://www.dac.com/
   sub: [ ARCH ]
   status: >
-    As of 2026-11-20: DAC 2027 research manuscripts closed 2026-11-18. DAC 2028 event
-    page is up (dac.com/events/dac-2028: San Jose Convention Center, June 25-28, 2028)
-    but no 2028 call for contributions yet.
+    As of 2026-11-29: DAC 2027 research manuscripts closed 2026-11-18. DAC 2028 event
+    page (San Jose Convention Center, June 25-28, 2028) but no 2028 call for
+    contributions yet.
 
 - name: MMSys
   ccfddl: mmsys
@@ -395,7 +400,7 @@
   cfp: https://mlsys.org/
   sub: [ MLSYS, SYS ]
   status: >
-    As of 2026-11-20: MLSys 2027 closed 2026-10-30. No MLSys 2028 call.
+    As of 2026-11-29: MLSys 2027 closed 2026-10-30. No MLSys 2028 call.
 
 - name: RTAS
   ccfddl: rtas
