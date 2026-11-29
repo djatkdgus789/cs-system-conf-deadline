@@ -19,52 +19,54 @@
   cfp: https://sigops.org/s/conferences/sosp/
   sub: [ SYS ]
   status: >
-    As of 2026-11-20: No SOSP 2027 CFP (Vancouver; Nov 30-Dec 3, 2027 per the previous
-    sweep). sigops.org indexes only a SIGOPS newsletter item naming Vancouver for SOSP
-    2027 (a hosting call) and SOSP 2026 pages; sigops.org blocked here.
+    As of 2026-11-29: No SOSP 2027 CFP. sigops.org indexes only the SIGOPS newsletter
+    item naming Vancouver for SOSP 2027 and SOSP 2026 pages; no /sosp/2027/ page; no
+    sosp2027 github.io repo; sigops.org blocked here. (Previous sweep noted Nov 30-Dec
+    3, 2027; not re-confirmed.)
 
 - name: FAST
   ccfddl: fast
   cfp: https://www.usenix.org/conferences/calls-for-papers
   sub: [ SYS ]
   status: >
-    As of 2026-11-20: No FAST '28 CFP on usenix.org (event page only: Seattle, Feb
-    28-Mar 1, 2028). For reference, the FAST '27 CFP PDF was dated 2026-01-22
-    (fast27_cfp_012226.pdf).
+    As of 2026-11-29: No FAST '28 CFP on usenix.org (event page only: Grand Hyatt
+    Seattle, Feb 28-Mar 1, 2028). For reference, the FAST '27 CFP PDF was dated
+    2026-01-22 (fast27_cfp_012226.pdf).
 
 - name: SoCC
   ccfddl: socc
   cfp: https://acmsocc.org/
   sub: [ SYS ]
   status: >
-    As of 2026-11-20: No SoCC 2027 CFP or site. SoCC 2026 (Singapore, Nov 18-20) just
-    held; acmsocc/acmsocc.github.io still redirects to /2026/ (last commit 2025-12-16),
-    acmsocc/2026 repo has no 2027 mention, no acmsocc/2027 repo; web search finds no
-    2027 call.
+    As of 2026-11-29: No SoCC 2027 CFP or site. acmsocc.github.io still points to /2026/
+    (last commit 2025-12-16); acmsocc/2026 last touched 2026-11-20 (schedule edit), no
+    2027 mention; no acmsocc/2027 repo; no 2027 call indexed (SoCC'26 round 1 abstracts
+    were due 2026-02-06).
 
 - name: APSys
   ccfddl: apsys
   cfp: https://sigops.org/s/conferences/apsys/
   sub: [ SYS ]
   status: >
-    As of 2026-11-20: No APSys 2027 CFP; no apsys27/apsys2027 github.io repo (2026's
-    apsys26.github.io, Bangkok Sep 17-18, 2026, has no 2027 mention).
+    As of 2026-11-29: No APSys 2027 CFP; no apsys27/apsys2027 github.io repo
+    (apsys26.github.io, last commit 2026-09-22, has no 2027 mention).
 
 - name: CLOUD
   ccfddl: cloud
   cfp: https://services.conferences.computer.org/
   sub: [ SYS ]
   status: >
-    As of 2026-11-20: No CLOUD 2027 / SERVICES 2027 CFP on
-    services.conferences.computer.org (latest is 2026, Sydney); SERVICES 2027 only
-    announced as 'North America' in the 2025 program.
+    As of 2026-11-29: No CLOUD 2027 / SERVICES 2027 CFP on
+    services.conferences.computer.org (latest is 2026, Sydney). IEEE Computer Society
+    events list now shows SERVICES 2027 as July 5-9, 2027, Abu Dhabi, UAE (per search
+    index; the 2025 program said 'North America') - recheck venue.
 
 - name: MASCOTS
   ccfddl: null
   cfp: https://mascots.org/
   sub: [ SYS ]
   status: >
-    As of 2026-11-20: No MASCOTS 2027 CFP or site (latest is mascots26.iitis.pl, Genova,
+    As of 2026-11-29: No MASCOTS 2027 CFP or site (latest is mascots26.iitis.pl, Genova,
     Oct 20-22, 2026).
 
 - name: SYSTOR
@@ -72,7 +74,7 @@
   cfp: https://www.systor.org/
   sub: [ SYS ]
   status: >
-    As of 2026-11-20: No SYSTOR 2027 CFP (latest is systor.org/2026, virtual, Sep 8-9,
+    As of 2026-11-29: No SYSTOR 2027 CFP (latest is systor.org/2026, virtual, Sep 8-9,
     2026; its CFP appeared on hpc-announce in March 2026).
 
 - name: VEE
@@ -80,7 +82,7 @@
   cfp: https://conf.researchr.org/series/vee
   sub: [ SYS ]
   status: >
-    As of 2026-11-20: No VEE CFP; no edition since VEE'22.
+    As of 2026-11-29: No VEE CFP; no edition since VEE'22.
 
 - name: MICRO
   ccfddl: micro
@@ -174,11 +176,10 @@
   cfp: https://euromlsys.eu/
   sub: [ MLSYS, SYS ]
   status: >
-    As of 2026-11-20: No EuroMLSys 2027 call. euromlsys/euromlsys.github.io
-    (euromlsys.eu) still shows the 6th edition (EuroSys '26, Edinburgh), untouched since
-    2026-04-26; eurosys2027/eurosys2027.github.io (updated 2026-11-20) has only the Call
-    for Workshops (notification 2026-10-30; workshops Monday April 19, 2027) and no
-    accepted-workshop list; no 2027 call indexed.
+    As of 2026-11-29: No EuroMLSys 2027 call. euromlsys.github.io untouched since
+    2026-04-26 (6th edition); eurosys2027 site (updated 2026-11-21) still shows only the
+    Call for Workshops (workshops Mon April 19, 2027), no accepted-workshop list; no
+    2027 call indexed (EuroMLSys '26 deadline was Feb 2026).
 
 - name: HotNets
   ccfddl: hotnets
@@ -201,7 +202,7 @@
   cfp: https://www.usenix.org/conference/nsdi28
   sub: [ SYS, NET ]
   status: >
-    As of 2026-11-20: No NSDI '28 CFP on usenix.org (event page only: Santa Clara, May
+    As of 2026-11-29: No NSDI '28 CFP on usenix.org (event page only: Santa Clara, May
     9-11, 2028). For reference, the NSDI '27 preliminary CFP PDF was dated 2026-02-03
     (nsdi27_cfp_020326.pdf).
 
@@ -210,7 +211,7 @@
   cfp: https://www.eurosys.org/
   sub: [ SYS ]
   status: >
-    As of 2026-11-20: No EuroSys 2028 site, host or CFP (no
+    As of 2026-11-29: No EuroSys 2028 site, host or CFP (no
     eurosys2028/eurosys2028.github.io repo; only tracker estimates indexed).
 
 - name: DATE
@@ -250,33 +251,42 @@
   cfp: https://esweek.org/
   sub: [ SYS ]
   status: >
-    As of 2026-11-20: No ESWEEK 2027 call; venue/dates TBD (esweek.org still on 2026,
-    Barcelona Oct 4-9; the ESWEEK 2026 call reached hpc-announce in January 2026).
+    As of 2026-11-29: No ESWEEK 2027 call yet. esweek.org home page now announces ESWEEK
+    2027 for October 10-15, 2027 in Long Beach, California (in-person), with 'CFP and
+    additional information for 2027 coming soon' (seen via two site-restricted searches;
+    esweek.org blocked here). No 2027 call on hpc-announce/SIGARCH (the 2026 call
+    reached hpc-announce in January 2026).
 
 - name: CASES
   ccfddl: null
   cfp: https://esweek.org/
   sub: [ ARCH ]
   status: >
-    As of 2026-11-20: No ESWEEK 2027 call; venue/dates TBD (esweek.org still on 2026,
-    Barcelona Oct 4-9; the ESWEEK 2026 call reached hpc-announce in January 2026).
+    As of 2026-11-29: No ESWEEK 2027 call yet. esweek.org home page now announces ESWEEK
+    2027 for October 10-15, 2027 in Long Beach, California (in-person), with 'CFP and
+    additional information for 2027 coming soon' (seen via two site-restricted searches;
+    esweek.org blocked here). No 2027 call on hpc-announce/SIGARCH (the 2026 call
+    reached hpc-announce in January 2026).
 
 - name: CODES+ISSS
   ccfddl: codesisss
   cfp: https://esweek.org/
   sub: [ ARCH ]
   status: >
-    As of 2026-11-20: No ESWEEK 2027 call; venue/dates TBD (esweek.org still on 2026,
-    Barcelona Oct 4-9; the ESWEEK 2026 call reached hpc-announce in January 2026). The
-    2026 materials name it 'CODES' (no '+ISSS').
+    As of 2026-11-29: No ESWEEK 2027 call yet. esweek.org home page now announces ESWEEK
+    2027 for October 10-15, 2027 in Long Beach, California (in-person), with 'CFP and
+    additional information for 2027 coming soon' (seen via two site-restricted searches;
+    esweek.org blocked here). No 2027 call on hpc-announce/SIGARCH (the 2026 call
+    reached hpc-announce in January 2026). The 2026 materials name it 'CODES' (no
+    '+ISSS').
 
 - name: RTSS
   ccfddl: rtss
   cfp: https://rtss.org/
   sub: [ SYS ]
   status: >
-    As of 2026-11-20: No RTSS 2027 CFP; venue and deadline TBD (only trackers list it,
-    as TBD).
+    As of 2026-11-29: No RTSS 2027 CFP, venue or site (no 2027.rtss.org indexed; RTSS
+    2026 in Yokohama Dec 9-11 not yet held).
 
 - name: ICCAD
   ccfddl: iccad
@@ -316,15 +326,15 @@
   cfp: https://www.hotstorage.org/
   sub: [ SYS ]
   status: >
-    As of 2026-11-20: No HotStorage 2027 CFP (2026 edition was co-located with SOSP 2026
-    in Prague; 2027 likely tied to SOSP 2027 workshops, none announced).
+    As of 2026-11-29: No HotStorage 2027 CFP (2026 edition co-located with SOSP 2026 in
+    Prague; no SOSP 2027 workshops announced).
 
 - name: DIMES
   ccfddl: null
   cfp: https://sigops.org/s/conferences/sosp/
   sub: [ SYS ]
   status: >
-    As of 2026-11-20: No DIMES 2027 call; SOSP 2027 (Vancouver) workshops not announced
+    As of 2026-11-29: No DIMES 2027 call; SOSP 2027 (Vancouver) workshops not announced
     (latest is DIMES'26 @ SOSP'26).
 
 - name: PLOS
@@ -332,7 +342,7 @@
   cfp: https://sigops.org/s/conferences/sosp/
   sub: [ SYS ]
   status: >
-    As of 2026-11-20: No PLOS 2027 call; SOSP 2027 (Vancouver) workshops not announced.
+    As of 2026-11-29: No PLOS 2027 call; SOSP 2027 (Vancouver) workshops not announced.
 
 - name: GPGPU
   ccfddl: null
@@ -367,7 +377,7 @@
   cfp: https://acmmmsys.org/
   sub: [ SYS, NET ]
   status: >
-    As of 2026-11-20: Both MMSys 2027 rounds closed (2026-09-17, 2026-11-19). No MMSys
+    As of 2026-11-29: Both MMSys 2027 rounds closed (2026-09-17, 2026-11-19). No MMSys
     2028 host or call announced (host proposals were due 2026-01-31).
 
 - name: ICDE
@@ -392,12 +402,13 @@
   cfp: https://2027.rtas.org/
   sub: [ SYS ]
   status: >
-    As of 2026-11-20: RTAS 2027 closed 2026-11-05. No RTAS 2028 site or call.
+    As of 2026-11-29: RTAS 2027 closed 2026-11-05. No RTAS 2028 site or call (no
+    2028.rtas.org, no CPS-IoT Week 2028 announcement).
 
 - name: SenSys
   ccfddl: sensys
   cfp: https://sensys.acm.org/
   sub: [ SYS, NET ]
   status: >
-    As of 2026-11-20: Both SenSys 2027 deadlines closed (2026-06-05, 2026-11-05). No
+    As of 2026-11-29: Both SenSys 2027 deadlines closed (2026-06-05, 2026-11-05). No
     SenSys 2028 site or call.
