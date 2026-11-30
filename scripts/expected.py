@@ -60,7 +60,7 @@ MANUAL = {
                "source": "CHEOPS 2026 call, site source cheops-workshop/cheops-workshop.github.io (before its extension; no timezone given, AoE assumed)"},
     "MASCOTS": {"year": 2026, "timezone": "AoE",
                 "rounds": [{"deadline": "2026-05-17 23:59:59"}],
-                "source": "MASCOTS 2026 deadline as listed by an aggregator (official page not reachable)"},
+                "source": "MASCOTS 2026 site (mascots26.iitis.pl), before its extension to 2026-06-05"},
     "NVMSA": {"year": 2026, "timezone": "AoE",
               "rounds": [{"deadline": "2026-04-20 23:59:59"}],
               "source": "NVMSA 2026 deadline as listed by an aggregator (official page not reachable; no timezone)"},

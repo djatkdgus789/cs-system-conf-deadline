@@ -319,7 +319,7 @@
   sub:
   - SYS
   based_on: 'MASCOTS 2026: 2026-05-17 23:59:59 (AoE)'
-  based_on_source: MASCOTS 2026 deadline as listed by an aggregator (official page not reachable)
+  based_on_source: MASCOTS 2026 site (mascots26.iitis.pl), before its extension to 2026-06-05
 - title: APSys
   year: 2027
   id: apsys27x
