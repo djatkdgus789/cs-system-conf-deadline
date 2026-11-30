@@ -379,7 +379,7 @@ footer {
   margin-top: 8px;
 }
 
-/* Acceptance chart beside each deadline: submissions (bars, left axis) and
+/* Acceptance chart on each conference's detail page: submissions (bars, left axis) and
    acceptance rate (line, right axis). Colours are categorical slots 1 and 2,
    validated together against the white page (CVD dE 24.7). Text stays in
    ink colours; only the marks carry the series colours. */
@@ -387,6 +387,7 @@ footer {
   min-height: 132px;
   margin-top: 4px;
 }
+.conf-acc-chart { max-width: 640px; min-height: 200px; margin-bottom: 8px; }
 
 .acc-legend {
   font-size: 11px;

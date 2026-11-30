@@ -1,5 +1,6 @@
 // Submissions (bars, left axis) and acceptance rate (line, right axis) per
-// year, drawn into every <div class="acc-chart" data-series="..."> on the page.
+// year, drawn into every <div class="acc-chart" data-series="..."> on the page
+// (the conference detail page); data-height overrides ACC.height.
 // Data: _data/acceptance.yml, embedded below as ACCEPTANCE.
 //
 // The rate axis is fixed at 0-60% for every conference, so lines can be
@@ -53,16 +54,7 @@ function accBarPath(x, y, w, h) {
          "V" + (y + h) + "Z";
 }
 
-function accTooltip() {
-  var tip = document.getElementById("acc-tooltip");
-  if (!tip) {
-    tip = document.createElement("div");
-    tip.id = "acc-tooltip";
-    tip.setAttribute("role", "tooltip");
-    document.body.appendChild(tip);
-  }
-  return tip;
-}
+{% include tooltip.js %}
 
 function accShowTip(evt, d) {
   var tip = accTooltip();
@@ -92,11 +84,6 @@ function accShowTip(evt, d) {
   left = Math.max(window.scrollX + 4, Math.min(left, window.scrollX + document.documentElement.clientWidth - tip.offsetWidth - 4));
   tip.style.left = left + "px";
   tip.style.top = (window.scrollY + r.top - tip.offsetHeight - 6) + "px";
-}
-
-function accHideTip() {
-  var tip = document.getElementById("acc-tooltip");
-  if (tip) tip.style.display = "none";
 }
 
 function drawAcceptanceChart(holder) {
@@ -135,7 +122,8 @@ function drawAcceptanceChart(holder) {
   var width = Math.max(220, holder.clientWidth || 300);
   var m = ACC.margin;
   var plotW = width - m.left - m.right;
-  var plotH = ACC.height - m.top - m.bottom;
+  var H = +holder.getAttribute("data-height") || ACC.height;
+  var plotH = H - m.top - m.bottom;
   var band = plotW / years.length;
   var barW = Math.min(ACC.barMax, band * 0.6);
 
@@ -149,7 +137,7 @@ function drawAcceptanceChart(holder) {
 
   var latest = rows[rows.length - 1];
   var svg = accEl("svg", {
-    width: width, height: ACC.height, viewBox: "0 0 " + width + " " + ACC.height,
+    width: width, height: H, viewBox: "0 0 " + width + " " + H,
     role: "img", "class": "acc-svg",
     "aria-label": series + ": submissions and acceptance rate, " + rows[0].year + "-" + latest.year +
       ". Latest: " + (latest.submitted ? latest.submitted + " submitted, " : "") + (100 * accRate(latest)).toFixed(1) + "% accepted."
@@ -185,7 +173,7 @@ function drawAcceptanceChart(holder) {
   var step = band >= 24 ? 1 : 2;
   years.forEach(function (yr, i) {
     if ((years.length - 1 - i) % step !== 0) return;
-    var t = accEl("text", { x: xMid(i), y: ACC.height - 4, "text-anchor": "middle", "class": "acc-tick" }, svg);
+    var t = accEl("text", { x: xMid(i), y: H - 4, "text-anchor": "middle", "class": "acc-tick" }, svg);
     t.textContent = "'" + String(yr).slice(2);
   });
 

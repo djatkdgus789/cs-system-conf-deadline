@@ -106,7 +106,7 @@
 
           <div id="{{conf.id}}" class="ConfItem {% if conf.expected %}expected{% endif %} {% for sub in conf.sub %} {{sub}}-conf {% endfor %}">
             <div class="row">
-            <div class="col-12 col-md-8">
+            <div class="col-12">
             <div class="row conf-row">
                 <div class="col-6">
                   <span class="conf-title">
@@ -184,9 +184,6 @@
                 </div>
               </div>
             </div>
-            </div>
-            <div class="col-12 col-md-4">
-              <div class="acc-chart" data-series="{{ conf.title | split: ' (' | first }}"></div>
             </div>
             </div>
             <div class="row">
@@ -276,15 +273,9 @@
           return $(b).attr('diff') - $(a).attr('diff');
         }).appendTo($("#coming_confs"));
 
-        // Acceptance charts, drawn after sorting so each knows its final
-        // width; redrawn when the layout width changes.
-        {% include acceptance_chart.js %}
-        drawAllAcceptanceCharts();
-        var accResize;
-        $(window).on("resize", function () {
-          clearTimeout(accResize);
-          accResize = setTimeout(drawAllAcceptanceCharts, 150);
-        });
+        // Tooltip helpers for the timeline (acceptance charts live on the
+        // conference detail pages).
+        {% include tooltip.js %}
 
         // Expected (estimated) deadlines can be hidden; the choice is remembered.
         function applyExpectedToggle() {

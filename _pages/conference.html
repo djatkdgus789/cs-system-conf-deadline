@@ -83,6 +83,7 @@ permalink:  /conference/
         <div id="conf-acceptance-block" class="row">
           <div class="col-12">
             <h5 style="margin-top: 1em;">Submissions and acceptance, 2017–2026</h5>
+            <div id="conf-acc-chart" class="acc-chart conf-acc-chart" data-height="180"></div>
             <div id="conf-acceptance"></div>
           </div>
         </div>
@@ -103,6 +104,7 @@ permalink:  /conference/
 
         {% include load_data.js %}
         {% include utils.js %}
+        {% include acceptance_chart.js %}
 
         addUtcTimeZones();
         try {
@@ -149,10 +151,19 @@ permalink:  /conference/
               (function () {
                 var rows = {{ site.data.acceptance[rk_series] | jsonify }};
                 var box = document.getElementById('conf-acceptance');
+                var chart = document.getElementById('conf-acc-chart');
                 if (!rows || !rows.length) {
+                  chart.parentNode.removeChild(chart);
                   box.textContent = 'No public acceptance data.';
                   return;
                 }
+                chart.setAttribute('data-series', {{ rk_series | jsonify }});
+                drawAcceptanceChart(chart);
+                var accResize;
+                $(window).on('resize', function () {
+                  clearTimeout(accResize);
+                  accResize = setTimeout(function () { drawAcceptanceChart(chart); }, 150);
+                });
                 var table = document.createElement('table');
                 table.className = 'acc-table';
                 var head = table.insertRow();
