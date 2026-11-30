@@ -125,6 +125,9 @@ CODES+ISSS:
 CF:          {}
 NVMSA:       {}
 GPGPU:       {}
+HiPEAC:
+  bk21: 1
+  note: Journal-first - papers are reviewed and published by ACM TACO, and accepted authors present at the conference. Not on the KIISE 2024 list, no CORE rank, and not a CSRankings venue.
 
 # ------------------------------------------------------------ ML System ----
 

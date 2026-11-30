@@ -132,7 +132,7 @@ Regenerate this table with `python3 scripts/upcoming.py --markdown`.
 
 ### Not yet listed
 
-55 conferences are tracked but have no open entry — either their next CFP is not out, or every
+56 conferences are tracked but have no open entry — either their next CFP is not out, or every
 round of their 2027 edition has closed and the next edition has not opened. They live in
 [`_data/watchlist.yml`](_data/watchlist.yml) with the page to confirm against and what is known so
 far. Several have announced a venue and dates while withholding deadlines:
@@ -157,7 +157,7 @@ The rest have nothing announced for their next edition:
 - **System**: SoCC, APSys, CLOUD, MASCOTS, SYSTOR, VEE, EMSOFT, RTSS, HotStorage, DIMES,
   PLOS, and the next EuroSys, MMSys, SenSys and RTAS
 - **Architecture**: MICRO, ASPLOS, HPCA, PACT, IISWC, ICCAD, ISLPED, CASES, CODES+ISSS,
-  NVMSA, GPGPU, and the next ISCA, DAC, DATE and FPGA
+  NVMSA, GPGPU, HiPEAC, and the next ISCA, DAC, DATE and FPGA
 - **HPC**: SC, PPoPP, CLUSTER, PODC, and the next IPDPS
 - **ML System**: EuroMLSys, and the next MLSys
 - **Database**: BigData, CIDR (2028), and the next ICDE and EDBT
@@ -285,8 +285,8 @@ then filled year by year from the documents themselves:
 
 Where both had the same year and disagreed — 14 cases — the value backed by the more official
 document was kept (PC chairs' message or proceedings front matter first); the file header lists
-each decision. 77 of the 79 tracked conferences have at least one year (524 conference-years, 15 of them rate only); 33 have nine or ten of the ten years. The eleven AI conferences come from the same two datasets; the file header explains how their disagreements (ACL and EMNLP counting long papers only or long and short, ICLR 2026 total submissions) were settled.
-Every conference currently on the front page has some. No usable figures were found for PLOS, NVMSA.
+each decision. 77 of the 80 tracked conferences have at least one year (524 conference-years, 15 of them rate only); 33 have nine or ten of the ten years. The eleven AI conferences come from the same two datasets; the file header explains how their disagreements (ACL and EMNLP counting long papers only or long and short, ICLR 2026 total submissions) were settled.
+Every conference with a confirmed (non-expected) deadline on the front page has some. No usable figures were found for PLOS, NVMSA and HiPEAC (whose papers are counted by ACM TACO, not per conference).
 
 ## Adding or updating a conference
 

@@ -390,6 +390,17 @@
   - SYS
   based_on: 'DIMES 2026: 2026-05-29 23:59:59 (AoE)'
   based_on_source: DIMES'26 call for papers on hpc-announce (before its extension)
+- title: HiPEAC
+  year: 2028
+  id: hipeac28x
+  expected: true
+  link: https://www.hipeac.net/
+  deadline: '2027-06-01 23:59:59'
+  timezone: AoE
+  sub:
+  - ARCH
+  based_on: 'HiPEAC 2027: 2026-06-01 23:59:59 (AoE)'
+  based_on_source: ccf-deadlines (https://www.hipeac.net/2027/glasgow/#/call-for-papers/)
 - title: HotStorage
   year: 2027
   id: hotstorage27x

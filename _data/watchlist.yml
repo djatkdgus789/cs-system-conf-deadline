@@ -504,3 +504,14 @@
     deadlines could not be read from here; trackers list abstract 2027-02-02 / paper
     2027-02-08 AoE (unconfirmed). PODC 2026 was abstract 2026-02-11, paper 2026-02-16
     AoE.
+
+- name: HiPEAC
+  ccfddl: hipeac
+  cfp: https://www.hipeac.net/
+  sub: [ ARCH ]
+  status: >
+    As of 2026-11-30: HiPEAC 2027 is January 18-20, 2027 in Glasgow, UK; its paper route
+    (submit to ACM TACO by 2026-06-01 and be accepted) has closed. HiPEAC is journal-first:
+    papers are reviewed and published by ACM TACO, and accepted authors present at the
+    conference. Watch hipeac.net news for the HiPEAC 2028 call (the 1 June TACO date has
+    held for 2026 and 2027).
