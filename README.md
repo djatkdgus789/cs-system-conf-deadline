@@ -132,7 +132,7 @@ Regenerate this table with `python3 scripts/upcoming.py --markdown`.
 
 ### Not yet listed
 
-54 conferences are tracked but have no open entry — either their next CFP is not out, or every
+55 conferences are tracked but have no open entry — either their next CFP is not out, or every
 round of their 2027 edition has closed and the next edition has not opened. They live in
 [`_data/watchlist.yml`](_data/watchlist.yml) with the page to confirm against and what is known so
 far. Several have announced a venue and dates while withholding deadlines:
@@ -145,6 +145,7 @@ far. Several have announced a venue and dates while withholding deadlines:
 | NSDI '28 | Hyatt Regency Santa Clara, May 9-11, 2028. |
 | FAST '28 | Seattle, February 28 - March 1, 2028. |
 | SC27 | Colorado Convention Center, Denver, November 14-19, 2027. |
+| PODC 2027 | Reykjavik University, Iceland, June 21-25, 2027. Call posted; its deadlines could not be read from here. |
 | ESWEEK 2027 | Long Beach, CA, October 10-15, 2027 (EMSOFT, CASES, CODES+ISSS). "CFP coming soon." |
 | ICCV 2027 | Hong Kong Convention and Exhibition Centre, October 2027. |
 | EMNLP 2027 | Mexico or Central America, tentatively early November 2027 (hybrid). |
@@ -157,7 +158,7 @@ The rest have nothing announced for their next edition:
   PLOS, and the next EuroSys, MMSys, SenSys and RTAS
 - **Architecture**: MICRO, ASPLOS, HPCA, PACT, IISWC, ICCAD, ISLPED, CASES, CODES+ISSS,
   NVMSA, GPGPU, and the next ISCA, DAC, DATE and FPGA
-- **HPC**: SC, PPoPP, CLUSTER, and the next IPDPS
+- **HPC**: SC, PPoPP, CLUSTER, PODC, and the next IPDPS
 - **ML System**: EuroMLSys, and the next MLSys
 - **Database**: BigData, CIDR (2028), and the next ICDE and EDBT
 - **Network**: HotNets
@@ -284,7 +285,7 @@ then filled year by year from the documents themselves:
 
 Where both had the same year and disagreed — 14 cases — the value backed by the more official
 document was kept (PC chairs' message or proceedings front matter first); the file header lists
-each decision. 76 of the 78 tracked conferences have at least one year (520 conference-years, 15 of them rate only); 33 have nine or ten of the ten years. The eleven AI conferences come from the same two datasets; the file header explains how their disagreements (ACL and EMNLP counting long papers only or long and short, ICLR 2026 total submissions) were settled.
+each decision. 77 of the 79 tracked conferences have at least one year (524 conference-years, 15 of them rate only); 33 have nine or ten of the ten years. The eleven AI conferences come from the same two datasets; the file header explains how their disagreements (ACL and EMNLP counting long papers only or long and short, ICLR 2026 total submissions) were settled.
 Every conference currently on the front page has some. No usable figures were found for PLOS, NVMSA.
 
 ## Adding or updating a conference

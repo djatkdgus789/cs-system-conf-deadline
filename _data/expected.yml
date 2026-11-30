@@ -8,7 +8,7 @@
 # moved forward one year, and is shown on the site with "(Expected)" after the
 # countdown. Real CFP dates go in _data/conferences/ instead.
 #
-# Generated 2026-11-29 from ccfddl/ccf-deadlines and the MANUAL table.
+# Generated 2026-11-30 from ccfddl/ccf-deadlines and the MANUAL table.
 
 - title: GPGPU
   year: 2027
@@ -58,6 +58,19 @@
   based_on: 'EuroMLSys 2026: 2026-02-15 23:59:59 (AoE)'
   based_on_source: EuroMLSys 2026 call, site source euromlsys/euromlsys.github.io (before its extension
     to 02-24)
+- title: PODC
+  year: 2027
+  id: podc27x
+  expected: true
+  link: https://www.podc.org/podc2027/call-for-papers/
+  abstract_deadline: '2027-02-11 23:59:59'
+  deadline: '2027-02-16 23:59:59'
+  timezone: AoE
+  sub:
+  - HPC
+  based_on: 'PODC 2026: 2026-02-16 23:59:59 (AoE)'
+  based_on_source: ccf-deadlines (https://www.podc.org/podc2026/)
+  known: Call posted, deadlines not confirmed yet. Reykjavik University, Iceland, June 21-25, 2027.
 - title: Euro-Par
   year: 2027
   id: europar27x

@@ -138,7 +138,7 @@
                 {% if conf.expected %}
                 <div class="meta">
                   <span class="expected-badge" title="No call for papers yet - this date is an estimate">Expected</span>
-                  No CFP yet. Dates and venue TBA.
+                  {% if conf.known %}{{ conf.known }}{% else %}No CFP yet. Dates and venue TBA.{% endif %}
                 </div>
                 <div class="note expected-note">
                   Estimated from the previous edition's deadline, {{ conf.based_on }}, moved forward one year.

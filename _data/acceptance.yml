@@ -517,6 +517,11 @@ PACT:
   - { year: 2021, submitted: 96, accepted: 25, source: "https://pact21.hotcrp.com/" }
   - { year: 2024, submitted: 69, accepted: 27, source: "https://pact24.hotcrp.com/" }
   - { year: 2025, submitted: 118, accepted: 34, source: "https://pact25.hotcrp.com/" }
+PODC:
+  - { year: 2021, submitted: 172, accepted: 44, source: "https://dl.acm.org/doi/proceedings/10.1145/3465084" }
+  - { year: 2023, submitted: 110, accepted: 29, source: "https://dl.acm.org/doi/proceedings/10.1145/3583668" }
+  - { year: 2025, submitted: 151, accepted: 41, source: "https://dl.acm.org/doi/proceedings/10.1145/3732772" }
+  - { year: 2026, submitted: 215, accepted: 42, source: "https://dl.acm.org/doi/proceedings/10.1145/3796701" }
 PODS:
   - { year: 2017, submitted: 101, accepted: 29 }
   - { year: 2018, submitted: 83, accepted: 29 }

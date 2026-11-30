@@ -142,6 +142,11 @@ CCGrid:      { core: "B",  kiise: 우수, bk21: 1 }
 ICPP:        { core: "B",  kiise: 우수, bk21: 2 }
 Euro-Par:    { core: "B",  kiise: 우수, bk21: 1 }
 CLUSTER:     { core: "C",  kiise: 우수, bk21: 1 }
+PODC:
+  core: "A*"
+  kiise: 최우수
+  bk21: 3
+  note: Not one of the venues CSRankings counts (its distributed-computing theory venues are not in its lists).
 
 # ------------------------------------------------------------- Database ----
 

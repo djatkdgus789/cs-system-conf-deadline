@@ -270,6 +270,8 @@ def main() -> int:
             entry["sub"] = w["sub"]
             entry["based_on"] = f"{name} {base['year']}: {old.strftime(FMT)} ({base['timezone']})"
             entry["based_on_source"] = base["source"]
+            if w.get("known"):
+                entry["known"] = w["known"]  # what is confirmed so far (venue, call posted)
             entries.append(entry)
 
     entries.sort(key=lambda e: e["deadline"])
