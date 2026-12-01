@@ -26,12 +26,15 @@
 
 - name: FAST
   ccfddl: fast
-  cfp: https://www.usenix.org/conferences/calls-for-papers
+  cfp: https://www.usenix.org/conference/fast28/call-for-papers
   sub: [ SYS ]
+  known: Preliminary call posted; its Fall deadline is not confirmed yet. Grand Hyatt Seattle, February 28 - March 1, 2028.
   status: >
-    As of 2026-11-29: No FAST '28 CFP on usenix.org (event page only: Grand Hyatt
-    Seattle, Feb 28-Mar 1, 2028). For reference, the FAST '27 CFP PDF was dated
-    2026-01-22 (fast27_cfp_012226.pdf).
+    As of 2026-12-01: The FAST '28 preliminary call is out (USENIX announcement: Spring
+    deadline Tuesday, March 16, 2027), now a real entry in 2028.yml. Kept here for the
+    Fall deadline, which could not be read (usenix.org is unreachable from here);
+    FAST '27's Fall deadline was 2026-09-15 AoE. Confirm on
+    usenix.org/conference/fast28/call-for-papers.
 
 - name: SoCC
   ccfddl: socc

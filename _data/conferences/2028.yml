@@ -3,6 +3,20 @@
 # Conferences whose *event* takes place in 2028 (see 2027.yml for the
 # policy and the schema: only deadlines from a published call for papers).
 
+# System --------------------------------------------------------------------
+
+- title: FAST (Spring)
+  year: 2028
+  id: fast28spring
+  full_name: USENIX Conference on File and Storage Technologies
+  link: https://www.usenix.org/conference/fast28/call-for-papers
+  deadline: "2027-03-16 23:59:59"
+  timezone: AoE
+  place: Seattle, WA, USA
+  date: February 28 - March 1, 2028
+  sub: [ SYS ]
+  note: First of two deadlines, from the preliminary call. USENIX's announcement gives Tuesday, March 16, 2027; its conference listing shows the same moment as 4:59 am Pacific on March 17, which is 11:59 pm AoE on March 16 (FAST '27 also used AoE, with no separate abstract registration). Notification is not confirmed yet - FAST '27's Spring round notified about 11 weeks after its deadline. At the Grand Hyatt Seattle. The Fall deadline is not listed until it can be read from the call.
+
 # Database ------------------------------------------------------------------
 
 - title: SIGMOD (Round 1)

@@ -230,6 +230,13 @@ def main() -> int:
     editions = dataset_editions(dataset)
     watchlist = yaml.safe_load(open(os.path.join(ROOT, "_data", "watchlist.yml"))) or []
 
+    # Rounds that already have a real entry are left out, so a series can have
+    # one round confirmed and a later round still estimated (FAST '28 Spring/Fall).
+    real = set()
+    for conf_path in glob.glob(os.path.join(ROOT, "_data", "conferences", "*.yml")):
+        for item in yaml.safe_load(open(conf_path)) or []:
+            real.add((item["title"], item["year"]))
+
     entries, skipped = [], []
     for w in watchlist:
         name = w["name"]
@@ -255,6 +262,8 @@ def main() -> int:
             if new.replace(tzinfo=tz) <= now:
                 continue  # the estimate is already in the past: nothing to count down to
             label = round_label(name, item, i, total)
+            if (f"{name}{label}", year) in real:
+                continue  # this round's real CFP dates are in _data/conferences/
             entry = {
                 "title": f"{name}{label}",
                 "year": year,

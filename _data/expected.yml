@@ -8,7 +8,7 @@
 # moved forward one year, and is shown on the site with "(Expected)" after the
 # countdown. Real CFP dates go in _data/conferences/ instead.
 #
-# Generated 2026-11-30 from ccfddl/ccf-deadlines and the MANUAL table.
+# Generated 2026-12-01 from ccfddl/ccf-deadlines and the MANUAL table.
 
 - title: GPGPU
   year: 2027
@@ -118,17 +118,6 @@
   - ARCH
   based_on: 'ISLPED 2026: 2026-03-09 23:59:00 (America/Los_Angeles)'
   based_on_source: ISLPED 2026 call for papers (11:59 pm Pacific)
-- title: FAST (Spring)
-  year: 2028
-  id: fast28r1x
-  expected: true
-  link: https://www.usenix.org/conferences/calls-for-papers
-  deadline: '2027-03-17 23:59:59'
-  timezone: AoE
-  sub: &id004
-  - SYS
-  based_on: 'FAST 2027: 2026-03-17 23:59:59 (AoE)'
-  based_on_source: ccf-deadlines (https://www.usenix.org/conference/fast27)
 - title: EMSOFT
   year: 2027
   id: emsoft27x
@@ -244,7 +233,7 @@
   abstract_deadline: '2027-04-16 23:59:59'
   deadline: '2027-04-23 23:59:59'
   timezone: UTC-4
-  sub: &id005
+  sub: &id004
   - SYS
   - NET
   based_on: 'NSDI 2027: 2026-04-23 23:59:59 (UTC-4)'
@@ -305,7 +294,7 @@
   abstract_deadline: '2027-05-07 23:59:59'
   deadline: '2027-05-14 23:59:59'
   timezone: AoE
-  sub: &id006
+  sub: &id005
   - SYS
   based_on: 'EuroSys 2027: 2026-05-14 23:59:59 (AoE)'
   based_on_source: ccf-deadlines (https://2027.eurosys.org/)
@@ -420,7 +409,7 @@
   abstract_deadline: '2027-05-29 23:59:59'
   deadline: '2027-06-05 23:59:59'
   timezone: AoE
-  sub: &id007
+  sub: &id006
   - SYS
   - NET
   based_on: 'SenSys 2027: 2026-06-05 23:59:59 (AoE)'
@@ -442,7 +431,7 @@
   link: https://icde2027.github.io/
   deadline: '2027-06-11 17:00:00'
   timezone: America/Los_Angeles
-  sub: &id008
+  sub: &id007
   - DB
   based_on: 'ICDE 2027: 2026-06-11 17:00:00 (America/Los_Angeles)'
   based_on_source: ccf-deadlines (https://icde2027.github.io/)
@@ -541,12 +530,15 @@
   year: 2028
   id: fast28r2x
   expected: true
-  link: https://www.usenix.org/conferences/calls-for-papers
+  link: https://www.usenix.org/conference/fast28/call-for-papers
   deadline: '2027-09-15 23:59:59'
   timezone: AoE
-  sub: *id004
+  sub:
+  - SYS
   based_on: 'FAST 2027: 2026-09-15 23:59:59 (AoE)'
   based_on_source: ccf-deadlines (https://www.usenix.org/conference/fast27)
+  known: Preliminary call posted; its Fall deadline is not confirmed yet. Grand Hyatt Seattle, February
+    28 - March 1, 2028.
 - title: NSDI (Fall)
   year: 2028
   id: nsdi28r2x
@@ -555,7 +547,7 @@
   abstract_deadline: '2027-09-10 23:59:59'
   deadline: '2027-09-17 23:59:59'
   timezone: UTC-4
-  sub: *id005
+  sub: *id004
   based_on: 'NSDI 2027: 2026-09-17 23:59:59 (UTC-4)'
   based_on_source: ccf-deadlines (https://www.usenix.org/conference/nsdi27)
 - title: MMSys (Round 1)
@@ -566,7 +558,7 @@
   abstract_deadline: '2027-09-17 23:59:59'
   deadline: '2027-09-17 23:59:59'
   timezone: AoE
-  sub: &id009
+  sub: &id008
   - SYS
   - NET
   based_on: 'MMSys 2027: 2026-09-17 23:59:59 (AoE)'
@@ -591,7 +583,7 @@
   abstract_deadline: '2027-09-17 23:59:59'
   deadline: '2027-09-24 23:59:59'
   timezone: AoE
-  sub: *id006
+  sub: *id005
   based_on: 'EuroSys 2027: 2026-09-24 23:59:59 (AoE)'
   based_on_source: ccf-deadlines (https://2027.eurosys.org/)
 - title: ICLR
@@ -671,7 +663,7 @@
   abstract_deadline: '2027-10-29 23:59:59'
   deadline: '2027-11-05 23:59:59'
   timezone: AoE
-  sub: *id007
+  sub: *id006
   based_on: 'SenSys 2027: 2026-11-05 23:59:59 (AoE)'
   based_on_source: ccf-deadlines (https://sensys.acm.org/2027/)
 - title: ICDE (Round 2)
@@ -681,7 +673,7 @@
   link: https://icde2027.github.io/
   deadline: '2027-11-11 17:00:00'
   timezone: America/Los_Angeles
-  sub: *id008
+  sub: *id007
   based_on: 'ICDE 2027: 2026-11-11 17:00:00 (America/Los_Angeles)'
   based_on_source: ccf-deadlines (https://icde2027.github.io/)
 - title: ISCA
@@ -729,7 +721,7 @@
   abstract_deadline: '2027-11-19 23:59:59'
   deadline: '2027-11-19 23:59:59'
   timezone: AoE
-  sub: *id009
+  sub: *id008
   based_on: 'MMSys 2027: 2026-11-19 23:59:59 (AoE)'
   based_on_source: ccf-deadlines (https://2027.acmmmsys.org)
 - title: ECCV
