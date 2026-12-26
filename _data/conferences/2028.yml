@@ -33,6 +33,19 @@
   sub: [ DB ]
   note: First of four rounds; papers appear in PACMMOD. Abstract submission includes declaring conflicts of interest. First decision (accept/reject/revise) shown; final decision after revision 2027-06-18. "All deadlines are 11:59 PM AoE." Read from the 2028 call as copied into ACM SIGMOD's site repository (sigmod-org/new-sigmod-conf-template), since 2028.sigmod.org cannot be opened from here.
 
+- title: EDBT (Cycle 1)
+  year: 2028
+  id: edbt28c1
+  full_name: International Conference on Extending Database Technology
+  link: https://edbticdt.github.io/2028/edbt-call-for-papers.html
+  deadline: "2027-02-03 23:59:59"
+  timezone: AoE
+  notification: "2027-04-05"
+  place: Aarhus, Denmark
+  date: March 28-31, 2028
+  sub: [ DB ]
+  note: First of three research-track cycles; at most three submissions per author per cycle. Author feedback 2027-03-14 to 03-19. First decision (accept/reject/revise) shown; revised papers due 2027-05-05, final decision 2027-05-31. "All times are AoE" with no clock time - end of day AoE is shown (EDBT 2027 used 5 pm Pacific instead). Read from the call as published in the conference's site repository (edbticdt/2028), since edbticdt.github.io cannot be opened from here.
+
 - title: SIGMOD (Round 2)
   year: 2028
   id: sigmod28r2
@@ -46,6 +59,33 @@
   date: June 17-23, 2028
   sub: [ DB ]
   note: Second of four rounds; papers appear in PACMMOD. Abstract submission includes declaring conflicts of interest. First decision (accept/reject/revise) shown; final decision after revision 2027-09-20. "All deadlines are 11:59 PM AoE." Read from the 2028 call as copied into ACM SIGMOD's site repository (sigmod-org/new-sigmod-conf-template), since 2028.sigmod.org cannot be opened from here.
+
+- title: EDBT (Cycle 2)
+  year: 2028
+  id: edbt28c2
+  full_name: International Conference on Extending Database Technology
+  link: https://edbticdt.github.io/2028/edbt-call-for-papers.html
+  deadline: "2027-06-02 23:59:59"
+  timezone: AoE
+  notification: "2027-08-09"
+  place: Aarhus, Denmark
+  date: March 28-31, 2028
+  sub: [ DB ]
+  note: Second of three research-track cycles; at most three submissions per author per cycle. Author feedback 2027-07-15 to 07-20. First decision (accept/reject/revise) shown; revised papers due 2027-09-08, final decision 2027-09-29. "All times are AoE" with no clock time - end of day AoE is shown (EDBT 2027 used 5 pm Pacific instead). Read from the call as published in the conference's site repository (edbticdt/2028), since edbticdt.github.io cannot be opened from here.
+
+- title: PODS (Cycle 1)
+  year: 2028
+  id: pods28c1
+  full_name: ACM Symposium on Principles of Database Systems
+  link: https://2028.sigmod.org/calls/dates/
+  abstract_deadline: "2027-05-26 23:59:59"
+  deadline: "2027-06-02 23:59:59"
+  timezone: AoE
+  notification: "2027-08-11"
+  place: Seoul, Korea
+  date: June 17-23, 2028
+  sub: [ DB ]
+  note: First of two cycles. Rebuttal 2027-07-26 to 07-29. Initial notification shown; revisions due 2027-08-25, final notification 2027-09-01. "All deadlines are 11:59 PM AoE." The PODS call was posted 2026-12-13.
 
 - title: SIGMOD (Round 3)
   year: 2028
@@ -61,6 +101,19 @@
   sub: [ DB ]
   note: Third of four rounds; papers appear in PACMMOD. Abstract submission includes declaring conflicts of interest. First decision (accept/reject/revise) shown; final decision after revision 2027-12-16. "All deadlines are 11:59 PM AoE." Read from the 2028 call as copied into ACM SIGMOD's site repository (sigmod-org/new-sigmod-conf-template), since 2028.sigmod.org cannot be opened from here.
 
+- title: EDBT (Cycle 3)
+  year: 2028
+  id: edbt28c3
+  full_name: International Conference on Extending Database Technology
+  link: https://edbticdt.github.io/2028/edbt-call-for-papers.html
+  deadline: "2027-10-06 23:59:59"
+  timezone: AoE
+  notification: "2027-12-06"
+  place: Aarhus, Denmark
+  date: March 28-31, 2028
+  sub: [ DB ]
+  note: Last of three research-track cycles; at most three submissions per author per cycle. Author feedback 2027-11-13 to 11-17. First decision (accept/reject/revise) shown; revised papers due 2028-01-05, final decision 2028-01-26. "All times are AoE" with no clock time - end of day AoE is shown (EDBT 2027 used 5 pm Pacific instead). Read from the call as published in the conference's site repository (edbticdt/2028), since edbticdt.github.io cannot be opened from here.
+
 - title: SIGMOD (Round 4)
   year: 2028
   id: sigmod28r4
@@ -74,3 +127,17 @@
   date: June 17-23, 2028
   sub: [ DB ]
   note: Last of four rounds; papers appear in PACMMOD. Abstract submission includes declaring conflicts of interest. First decision (accept/reject/revise) shown; final decision after revision 2028-03-17. "All deadlines are 11:59 PM AoE." Read from the 2028 call as copied into ACM SIGMOD's site repository (sigmod-org/new-sigmod-conf-template), since 2028.sigmod.org cannot be opened from here.
+
+- title: PODS (Cycle 2)
+  year: 2028
+  id: pods28c2
+  full_name: ACM Symposium on Principles of Database Systems
+  link: https://2028.sigmod.org/calls/dates/
+  abstract_deadline: "2027-12-01 23:59:59"
+  deadline: "2027-12-08 23:59:59"
+  timezone: AoE
+  notification: "2028-02-09"
+  place: Seoul, Korea
+  date: June 17-23, 2028
+  sub: [ DB ]
+  note: Second of two cycles. Rebuttal 2028-01-24 to 01-27. Initial notification shown; revisions due 2028-02-23, final notification 2028-03-01. "All deadlines are 11:59 PM AoE." The PODS call was posted 2026-12-13.

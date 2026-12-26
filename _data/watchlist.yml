@@ -18,22 +18,22 @@
   ccfddl: sosp
   cfp: https://sigops.org/s/conferences/sosp/
   sub: [ SYS ]
+  known: Vancouver, Canada, November 30 - December 3, 2027. No call yet.
   status: >
-    As of 2026-11-29: No SOSP 2027 CFP. sigops.org indexes only the SIGOPS newsletter
-    item naming Vancouver for SOSP 2027 and SOSP 2026 pages; no /sosp/2027/ page; no
-    sosp2027 github.io repo; sigops.org blocked here. (Previous sweep noted Nov 30-Dec
-    3, 2027; not re-confirmed.)
+    As of 2026-12-26: sosp.org lists the 33rd SOSP for Nov 30 - Dec 3, 2027 in
+    Vancouver. The submission site sosp27.hotcrp.com exists but shows no dates
+    ('Submissions are currently closed'). No call yet.
 
 - name: FAST
   ccfddl: fast
   cfp: https://www.usenix.org/conference/fast28/call-for-papers
   sub: [ SYS ]
-  known: Preliminary call posted; its Fall deadline is not confirmed yet. Grand Hyatt Seattle, February 28 - March 1, 2028.
+  known: Preliminary call posted; its Fall deadline is not confirmed yet (trackers say 2027-09-07). Grand Hyatt Seattle, February 28 - March 1, 2028.
   status: >
-    As of 2026-12-01: The FAST '28 preliminary call is out (USENIX announcement: Spring
-    deadline Tuesday, March 16, 2027), now a real entry in 2028.yml. Kept here for the
-    Fall deadline, which could not be read (usenix.org is unreachable from here);
-    FAST '27's Fall deadline was 2026-09-15 AoE. Confirm on
+    As of 2026-12-26: the FAST '28 Spring deadline (2027-03-16 AoE) is a real entry in
+    2028.yml. The Fall deadline is still unread: ccf-deadlines PR #3454 gives Fall
+    2027-09-07 23:59 AoE (notifications Jun 3 and Dec 7, 2027), but the PR itself says
+    the dates were not verified against the CFP. Confirm on
     usenix.org/conference/fast28/call-for-papers.
 
 - name: SoCC
@@ -92,8 +92,8 @@
   cfp: https://www.microarch.org/
   sub: [ ARCH, SYS ]
   status: >
-    As of 2026-11-29: Unchanged: MICRO-59 (Athens) done; no MICRO 2027 (60th) venue,
-    site or CFP on microarch.org.
+    As of 2026-12-26: no MICRO 2027 (60th) venue, dates or call. A SIGARCH post of
+    2026-12-04 names the PC co-chairs and asks the community for comments by 2027-01-15.
 
 - name: ASPLOS
   ccfddl: asplos
@@ -129,17 +129,6 @@
     As of 2026-11-29: Unchanged: IISWC 2026 (Boulder) done; no IISWC 2027 site or CFP on
     iiswc.org, SIGARCH or TCCA.
 
-- name: SC
-  ccfddl: sc
-  cfp: https://supercomputing.org/
-  sub: [ HPC ]
-  status: >
-    As of 2026-11-29: SC27 site live (Denver, Colorado Convention Center, Nov 14-19,
-    2027; official Denver page now indexed), but no technical-papers call or deadline
-    published/indexed; only Student Volunteer dates (apps open Dec 2026, close
-    2027-03-19). SC calls usually open ~March. Recheck
-    sc27.supercomputing.org/program/papers/.
-
 - name: PPoPP
   ccfddl: ppopp
   cfp: https://ppopp-conference.org/
@@ -152,6 +141,7 @@
   ccfddl: icpp
   cfp: https://www.icpp-conf.org/
   sub: [ HPC ]
+  known: Sapporo, Japan, September 13-17, 2027. Call "coming soon".
   status: >
     As of 2026-11-29: Unchanged: site source icpp2027/icpp2027.github.io (last commit
     2026-09-23) still says 'Call for Papers, coming soon!' (56th, Sapporo, Sep 13-17,
@@ -161,31 +151,23 @@
   ccfddl: cluster
   cfp: https://clustercomp.org/
   sub: [ HPC ]
+  known: Rennes, France, September 21-24, 2027. No call yet.
   status: >
-    As of 2026-11-29: No clustercomp.org/2027 page, venue or CFP: site source
-    ieeecluster/ieeecluster.github.io (last commit 2026-09-23) has no 2027 directory
-    (only a 'CLUSTER 2027 Presentation' slot in the 2026 program). Recheck that repo for
-    a 2027/ directory.
+    As of 2026-12-26: site source ieeecluster/ieeecluster.github.io gained a 2027/
+    directory (merged 2026-12-04): 'September 21st-24th, 2027, Rennes, France'. Its
+    papers page is still an unedited copy of the 2026 call (2026 dates, Alexandria VA),
+    so no 2027 deadlines yet.
 
 - name: Euro-Par
   ccfddl: europar
   cfp: https://www.euro-par.org/
   sub: [ HPC ]
+  known: Groningen, the Netherlands, August 23-27, 2027. Site up, no call yet.
   status: >
     As of 2026-11-29: Unchanged: 2027.euro-par.org (33rd, Groningen, Aug 23-27, 2027)
     has About/Format/Committees pages only; no call for papers, workshops call or
     deadlines (the 2026 workshop call went to hpc-announce in Nov-Dec 2025, the paper
     CFP in Jan 2026).
-
-- name: EuroMLSys
-  ccfddl: null
-  cfp: https://euromlsys.eu/
-  sub: [ MLSYS, SYS ]
-  status: >
-    As of 2026-11-29: No EuroMLSys 2027 call. euromlsys.github.io untouched since
-    2026-04-26 (6th edition); eurosys2027 site (updated 2026-11-21) still shows only the
-    Call for Workshops (workshops Mon April 19, 2027), no accepted-workshop list; no
-    2027 call indexed (EuroMLSys '26 deadline was Feb 2026).
 
 - name: HotNets
   ccfddl: hotnets
@@ -207,6 +189,7 @@
   ccfddl: nsdi
   cfp: https://www.usenix.org/conference/nsdi28
   sub: [ SYS, NET ]
+  known: Hyatt Regency Santa Clara, May 9-11, 2028. No call yet.
   status: >
     As of 2026-11-29: No NSDI '28 CFP on usenix.org (event page only: Santa Clara, May
     9-11, 2028). For reference, the NSDI '27 preliminary CFP PDF was dated 2026-02-03
@@ -244,19 +227,11 @@
     As of 2026-11-29: IPDPS 2027 closed 2026-10-08. ipdps.org/future-hosts.html still
     invites EOIs to host IPDPS 2028 (outside the US); no host or CFP.
 
-- name: EDBT
-  ccfddl: edbt
-  cfp: https://edbticdt2027.github.io/
-  sub: [ DB ]
-  status: >
-    As of 2026-11-29: no EDBT/ICDT 2028 CFP, host or site (no
-    edbticdt2028/edbticdt2028.github.io or edbt2028 repo; edbticdt2027 repo, updated
-    2026-11-23, has no 2028 mention; search finds nothing).
-
 - name: EMSOFT
   ccfddl: emsoft
   cfp: https://esweek.org/
   sub: [ SYS ]
+  known: Embedded Systems Week, Long Beach, CA, October 10-15, 2027. "CFP coming soon."
   status: >
     As of 2026-11-29: No ESWEEK 2027 call yet. esweek.org home page now announces ESWEEK
     2027 for October 10-15, 2027 in Long Beach, California (in-person), with 'CFP and
@@ -268,6 +243,7 @@
   ccfddl: null
   cfp: https://esweek.org/
   sub: [ ARCH ]
+  known: Embedded Systems Week, Long Beach, CA, October 10-15, 2027. "CFP coming soon."
   status: >
     As of 2026-11-29: No ESWEEK 2027 call yet. esweek.org home page now announces ESWEEK
     2027 for October 10-15, 2027 in Long Beach, California (in-person), with 'CFP and
@@ -279,6 +255,7 @@
   ccfddl: codesisss
   cfp: https://esweek.org/
   sub: [ ARCH ]
+  known: Embedded Systems Week, Long Beach, CA, October 10-15, 2027. "CFP coming soon."
   status: >
     As of 2026-11-29: No ESWEEK 2027 call yet. esweek.org home page now announces ESWEEK
     2027 for October 10-15, 2027 in Long Beach, California (in-person), with 'CFP and
@@ -291,9 +268,10 @@
   ccfddl: rtss
   cfp: https://rtss.org/
   sub: [ SYS ]
+  known: Naples, Italy, November 30 - December 3, 2027. Deadlines TBD.
   status: >
-    As of 2026-11-29: No RTSS 2027 CFP, venue or site (no 2027.rtss.org indexed; RTSS
-    2026 in Yokohama Dec 9-11 not yet held).
+    As of 2026-12-26: 2027.rtss.org is up - 48th RTSS, Naples, Italy, Nov 30 - Dec 3,
+    2027; all deadlines TBD.
 
 - name: ICCAD
   ccfddl: iccad
@@ -309,8 +287,10 @@
   cfp: https://www.islped.org/
   sub: [ ARCH ]
   status: >
-    As of 2026-11-29: Unchanged: no islped.org/2027 page, venue or call. The 2026 CfP
-    was released 2026-01-04, so the 2027 call is plausible Dec 2026-Jan 2027.
+    As of 2026-12-26: one site-restricted search summary described an islped.org page
+    titled ISLPED 2027 (Seoul, July 26-28, 2027; abstract 03-08, paper 03-15) next to
+    stale 'to be announced' text; a second search found no 2027 page at all. Not
+    confirmed - recheck islped.org for a 2027 call with a time zone.
 
 - name: CIDR
   ccfddl: cidr
@@ -425,6 +405,7 @@
   ccfddl: nips
   cfp: https://neurips.cc/
   sub: [ AI ]
+  known: Somewhere in Europe (the only detail announced) - no city, dates or call yet.
   status: >
     As of 2026-11-29 no NeurIPS 2027 call or dates on neurips.cc; the Future Meetings
     page lists 2027 only as 'Europe' (no city/dates; 2028 = Western United States). The
@@ -444,20 +425,11 @@
   ccfddl: cvpr
   cfp: https://cvpr.thecvf.com/
   sub: [ AI ]
+  known: San Antonio, TX; no dates or call yet.
   status: >
     As of 2026-11-29 the CVF conferences page lists CVPR 2028 in San Antonio (general
     chairs named) but no dates and no call; the CVPR 2027 call (Nov 2026 deadlines) just
     closed.
-
-- name: ICCV
-  ccfddl: iccv
-  cfp: https://iccv.thecvf.com/
-  sub: [ AI ]
-  status: >
-    As of 2026-11-29 ICCV 2027 has venue/dates but no paper deadline or call: Hong Kong
-    Convention and Exhibition Centre; iccv.thecvf.com/Conferences/2027/Dates lists Oct
-    3-7, 2027 (workshops/tutorials Oct 3-4, main Oct 5-7) while the ICCV and CVF
-    homepages say Oct 2-8, 2027.
 
 - name: ECCV
   ccfddl: eccv
@@ -471,6 +443,7 @@
   ccfddl: emnlp
   cfp: https://2027.emnlp.org/
   sub: [ AI ]
+  known: Hybrid, in Mexico or Central America, tentatively early November 2027. No ARR cycle named yet.
   status: >
     As of 2026-11-29 no EMNLP 2027 call; ACL's Joint Call for Workshop Proposals 2027
     says EMNLP 2027 will be hybrid, physically in Mexico or Central America, tentatively

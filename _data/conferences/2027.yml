@@ -234,7 +234,7 @@
   place: Burghausen, Germany
   date: May 24-26, 2027
   sub: [ SYS ]
-  note: Hard deadline for research and position papers (and panel proposals). The CFP gives the date, Monday 2027-02-01, but no time or timezone - end of day AoE, the latest reading, is shown here, so submit earlier to be safe.
+  note: Hard deadline for research and position papers (and panel proposals). The CFP gives the date, Monday 2027-02-01, but no time or timezone; the HotCRP submission site shows the deadline as Tuesday, Feb 2, 2027, 6:59:59 AM EST, which is end of day 2027-02-01 AoE.
 
 - title: CHEOPS
   year: 2027
@@ -365,6 +365,20 @@
   sub: [ MLSYS, SYS ]
   note: OpenReview submissions open 2026-10-19 at 12:00 PT. The Dates page says noon PT; the Call for Papers says 20:00 UTC (13:00 PDT) - the earlier time is shown here.
 
+- title: EuroMLSys
+  year: 2027
+  id: euromlsys27
+  full_name: European Workshop on Machine Learning and Systems
+  link: https://euromlsys.eu/
+  deadline: "2027-02-10 23:59:59"
+  timezone: AoE
+  notification: "2027-03-02"
+  place: Rabat, Morocco
+  date: April 19, 2027
+  sub: [ MLSYS ]
+  note: 7th edition, a full-day workshop co-located with EuroSys 2027. No abstract round. Final paper due 2027-03-20. Read from the site's repository (euromlsys/euromlsys.github.io), since euromlsys.eu cannot be opened from here.
+
+
 # HPC -----------------------------------------------------------------------
 
 - title: IPDPS
@@ -393,7 +407,7 @@
   place: Dallas-Fort Worth, TX, USA
   date: May 24-27, 2027
   sub: [ HPC ]
-  note: Trackers list an extension to abstract 12-01 / paper 12-08; the official call still shows 11-24 / 12-01, so the earlier dates stay.
+  note: The original deadlines are shown. An extension to abstract 12-01 / paper 12-08 AoE was announced on the official site (news item of 2026-11-23); the call-for-papers page itself still shows 11-24 / 12-01.
 
 - title: ICS
   year: 2027
@@ -422,6 +436,21 @@
   date: June 7-10, 2027
   sub: [ HPC ]
   note: Part of ACM FCRC 2027; main conference June 7-9, workshops June 10. Abstract registration required; firm paper deadline. The page gives dates but no time or timezone - end of day AoE, the latest reading, is shown, so submit earlier to be safe.
+
+- title: SC
+  year: 2027
+  id: sc27
+  full_name: International Conference for High Performance Computing, Networking, Storage and Analysis
+  link: https://sc27.supercomputing.org/program/papers/
+  abstract_deadline: "2027-03-25 23:59:59"
+  deadline: "2027-04-01 23:59:59"
+  timezone: AoE
+  notification: "2027-07-01"
+  place: Denver, CO, USA
+  date: November 14-19, 2027
+  sub: [ HPC ]
+  note: Technical papers; "(No Extensions)" on the paper deadline. "All Deadlines Are 11:59 PM Anywhere on Earth." Submissions open 2027-02-25. The Artifact Description appendix is mandatory, due 2027-04-28. Final papers due 2027-08-30.
+
 
 # Database ------------------------------------------------------------------
 
@@ -736,10 +765,11 @@
   link: https://2027.aclweb.org/calls/main/
   deadline: "2027-01-04 23:59:59"
   timezone: AoE
+  notification: "2027-05-07"
   place: Kyoto, Japan
   date: August 17-22, 2027
   sub: [ AI ]
-  note: Submit through ACL Rolling Review - the deadline shown is the ARR January 2027 cycle; the ACL commitment deadline is still TBA. Main conference August 20-22.
+  note: Submit through ACL Rolling Review - the deadline shown is the ARR January 2027 cycle. Papers with ARR reviews are committed to ACL by 2027-03-15. "All deadlines are 11:59 pm UTC-12h (anywhere on earth)." Main conference August 20-22.
 
 - title: IJCAI
   year: 2027
@@ -768,3 +798,17 @@
   date: July 31 - August 6, 2027
   sub: [ AI ]
   note: Strict deadlines, no extensions; the submission site opens 2027-01-08. First-stage rejections 2027-02-23. Per-author submission quotas apply. Main conference August 2-4.
+
+- title: ICCV
+  year: 2027
+  id: iccv27
+  full_name: IEEE/CVF International Conference on Computer Vision
+  link: https://iccv.thecvf.com/Conferences/2027/Dates
+  abstract_deadline: "2027-03-04 23:59:59"
+  deadline: "2027-03-11 23:59:59"
+  timezone: AoE
+  notification: "2027-06-09"
+  place: Hong Kong
+  date: October 3-7, 2027
+  sub: [ AI ]
+  note: The abstract deadline is paper enrollment (registration). The dates page gives days only, "(Anywhere on Earth)" - end of day AoE is shown. Reviews and rebuttal May 5-12, camera-ready July 9. Workshops October 3-4, main conference October 5-7 per the dates page (the home page still says October 2-8). No call-for-papers page yet.

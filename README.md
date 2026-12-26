@@ -30,7 +30,7 @@ date came from — check it before you rely on one.
 
 ## What's covered
 
-58 deadlines, for 2027 editions, SIGMOD 2028 and FAST '28 (last checked 2026-12-01). A struck-through paper deadline has already closed. The site
+66 deadlines, for 2027 editions and the 2028 editions of SIGMOD, PODS, EDBT and FAST (last checked 2026-12-26). A struck-through paper deadline has already closed. The site
 hides closed deadlines, but they stay in the data files and in this table as the record of
 the cycle.
 
@@ -49,9 +49,9 @@ Regenerate this table with `python3 scripts/upcoming.py --markdown`.
 | [SenSys (2nd deadline) 2027](https://sensys.acm.org/2027/) | 2026-10-29 | ~~2026-11-05~~ | AoE | 2027-01-28 | May 17-20, 2027 | Boulder, CO, USA | Merged | ✓ | 우수 | 3 |
 | [ICPE 2027](https://icpe2027.spec.org/important-dates/) | 2026-11-09 | ~~2026-11-16~~ | AoE | 2027-01-25 | May 24-28, 2027 | Gothenburg, Sweden | B | — | — | — |
 | [MMSys (Round 2) 2027](https://2027.acmmmsys.org/deadlines.html) | 2026-11-12 | ~~2026-11-19~~ | AoE | 2026-12-22 | March 30 - April 2, 2027 | Ghent, Belgium | A | — | 우수 | — |
-| [DSN 2027](https://dsn2027-berlin.github.io/call-for-contributions/) | 2026-11-25 | 2026-12-02 | AoE | 2027-03-18 | June 22-25, 2027 | Berlin, Germany | A | — | 우수 | 2 |
-| [Middleware (Winter cycle) 2027](https://middleware-conf.github.io/2027/call-for-papers/) | 2026-11-27 | 2026-12-04 | AoE | 2027-03-29 | December 13-17, 2027 | Kyoto, Japan | A | — | 우수 | 2 |
-| [OSDI 2027](https://www.usenix.org/conference/osdi27/call-for-papers) | 2026-12-01 | 2026-12-08 | America/New_York | 2027-03-16 | July 7-9, 2027 | Baltimore, MD, USA | A* | ✓ | 최우수 | 4 |
+| [DSN 2027](https://dsn2027-berlin.github.io/call-for-contributions/) | 2026-11-25 | ~~2026-12-02~~ | AoE | 2027-03-18 | June 22-25, 2027 | Berlin, Germany | A | — | 우수 | 2 |
+| [Middleware (Winter cycle) 2027](https://middleware-conf.github.io/2027/call-for-papers/) | 2026-11-27 | ~~2026-12-04~~ | AoE | 2027-03-29 | December 13-17, 2027 | Kyoto, Japan | A | — | 우수 | 2 |
+| [OSDI 2027](https://www.usenix.org/conference/osdi27/call-for-papers) | 2026-12-01 | ~~2026-12-08~~ | America/New_York | 2027-03-16 | July 7-9, 2027 | Baltimore, MD, USA | A* | ✓ | 최우수 | 4 |
 | [SIGMETRICS (Winter round) 2027](https://www.sigmetrics.org/sigmetrics2027/pages/cfp.html) | 2027-01-04 | 2027-01-11 | AoE | 2027-03-10 | June 7-10, 2027 | Atlanta, GA, USA | A* | ✓ | 최우수 | 3 |
 | [ICDCS 2027](https://icdcs2027.icdcs.org/calls/call-for-research-papers/) | 2027-01-06 | 2027-01-13 | AoE | 2027-04-18 | July 5-8, 2027 | Melbourne, Australia | A | — | 우수 | 3 |
 | [SIGOPS ATC 2027](https://atc.sigops.org/2027/) | — | 2027-01-19 | AoE | 2027-04-27 | June 28 - July 1, 2027 | Rennes, France | A | next tier | 최우수 | 3 |
@@ -68,7 +68,7 @@ Regenerate this table with `python3 scripts/upcoming.py --markdown`.
 | [FPGA 2027](https://www.isfpga.org/call-for-papers/) | 2026-10-01 | ~~2026-10-08~~ | AoE | 2026-12-08 | March 2027 | California, USA | A | — | 우수 | — |
 | [ISCA 2027](https://iscaconf.org/isca2027/submit/callforpapers.php) | 2026-11-09 | ~~2026-11-16~~ | AoE | 2027-03-26 | June 5-9, 2027 | Atlanta, GA, USA | A* | ✓ | 최우수 | 4 |
 | [DAC 2027](https://dac.com/2027/program/research-manuscript-submissions) | 2026-11-11 | ~~2026-11-18~~ | America/Los_Angeles | 2027-03-08 | July 11-14, 2027 | San Jose, CA, USA | A* | ✓ | 최우수 | 3 |
-| [ISPASS 2027](https://ispass.org/2027/cfp/) | 2026-12-11 | 2026-12-18 | AoE | 2027-03-08 | May 9-11, 2027 | New York City, NY, USA | B | — | 우수 | 1 |
+| [ISPASS 2027](https://ispass.org/2027/cfp/) | 2026-12-11 | ~~2026-12-18~~ | AoE | 2027-03-08 | May 9-11, 2027 | New York City, NY, USA | B | — | 우수 | 1 |
 | [CF 2027](https://www.computingfrontiers.org/2027/) | 2027-01-18 | 2027-01-25 | AoE | 2027-03-15 | May 25-27, 2027 | Trento, Italy | — | — | — | — |
 
 ### ML System (`MLSYS`)
@@ -76,15 +76,17 @@ Regenerate this table with `python3 scripts/upcoming.py --markdown`.
 | Conference | Abstract | Paper | Timezone | Notification | Conference dates | Venue | CORE | CSRankings | KIISE | BK21 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [MLSys 2027](https://mlsys.org/Conferences/2027/Dates) | — | ~~2026-10-30~~ | America/Los_Angeles | 2027-02-28 | June 21-25, 2027 | Bellevue, WA, USA | — | — | 우수 | — |
+| [EuroMLSys 2027](https://euromlsys.eu/) | — | 2027-02-10 | AoE | 2027-03-02 | April 19, 2027 | Rabat, Morocco | — | — | — | — |
 
 ### HPC (`HPC`)
 
 | Conference | Abstract | Paper | Timezone | Notification | Conference dates | Venue | CORE | CSRankings | KIISE | BK21 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [IPDPS 2027](http://www.ipdps.org/ipdps2027/2027-call-for-papers.html) | 2026-10-01 | ~~2026-10-08~~ | AoE | 2027-02-02 | June 1-5, 2027 | Seattle, WA, USA | A | — | 우수 | 2 |
-| [CCGrid 2027](https://hpcclab.org/ccgrid27-call-for-papers/) | 2026-11-24 | 2026-12-01 | AoE | 2027-02-01 | May 24-27, 2027 | Dallas-Fort Worth, TX, USA | B | — | 우수 | 1 |
-| [ICS 2027](https://klab-ai3.github.io/ics2027/calls-cfp.html) | 2026-12-01 | 2026-12-07 | AoE | 2027-03-12 | June 5-8, 2027 | Atlanta, GA, USA | A | ✓ | 우수 | 2 |
+| [CCGrid 2027](https://hpcclab.org/ccgrid27-call-for-papers/) | 2026-11-24 | ~~2026-12-01~~ | AoE | 2027-02-01 | May 24-27, 2027 | Dallas-Fort Worth, TX, USA | B | — | 우수 | 1 |
+| [ICS 2027](https://klab-ai3.github.io/ics2027/calls-cfp.html) | 2026-12-01 | ~~2026-12-07~~ | AoE | 2027-03-12 | June 5-8, 2027 | Atlanta, GA, USA | A | ✓ | 우수 | 2 |
 | [HPDC 2027](https://hpdc.sci.utah.edu/2027/) | 2027-01-11 | 2027-01-18 | AoE | 2027-03-30 | June 7-10, 2027 | Atlanta, GA, USA | A | ✓ | 우수 | 2 |
+| [SC 2027](https://sc27.supercomputing.org/program/papers/) | 2027-03-25 | 2027-04-01 | AoE | 2027-07-01 | November 14-19, 2027 | Denver, CO, USA | A | ✓ | 최우수 | 3 |
 
 ### Database (`DB`)
 
@@ -98,22 +100,27 @@ Regenerate this table with `python3 scripts/upcoming.py --markdown`.
 | [VLDB (November round) 2027](https://www.vldb.org/2027/important-dates.html) | 2026-10-25 | ~~2026-11-01~~ | America/Los_Angeles | 2026-12-15 | August 23-27, 2027 | Athens, Greece | A* | ✓ | 최우수 | 4 |
 | [ICDE (Round 2) 2027](https://icde2027.github.io/important-dates.html) | — | ~~2026-11-11~~ | America/Los_Angeles | 2027-02-10 | May 17-21, 2027 | Copenhagen, Denmark | A* | next tier | 최우수 | 3 |
 | [DASFAA 2027](https://dasfaa2027.github.io/CallforResearchTrack/list.htm) | — | ~~2026-11-25~~ | AoE | 2027-01-25 | May 27-30, 2027 | Shenyang, China | B | — | 우수 | 1 |
-| [VLDB (December round) 2027](https://www.vldb.org/2027/important-dates.html) | 2026-11-25 | 2026-12-01 | America/Los_Angeles | 2027-01-15 | August 23-27, 2027 | Athens, Greece | A* | ✓ | 최우수 | 4 |
-| [PODS (Cycle 2) 2027](https://2027.sigmod.org/calls_papers_pods_research.shtml) | 2026-12-03 | 2026-12-10 | AoE | 2027-02-08 | June 13-18, 2027 | Huntington Beach, CA, USA | A* | next tier | 최우수 | 3 |
+| [VLDB (December round) 2027](https://www.vldb.org/2027/important-dates.html) | 2026-11-25 | ~~2026-12-01~~ | America/Los_Angeles | 2027-01-15 | August 23-27, 2027 | Athens, Greece | A* | ✓ | 최우수 | 4 |
+| [PODS (Cycle 2) 2027](https://2027.sigmod.org/calls_papers_pods_research.shtml) | 2026-12-03 | ~~2026-12-10~~ | AoE | 2027-02-08 | June 13-18, 2027 | Huntington Beach, CA, USA | A* | next tier | 최우수 | 3 |
 | [VLDB (January round) 2027](https://www.vldb.org/2027/important-dates.html) | 2026-12-25 | 2027-01-01 | America/Los_Angeles | 2027-02-15 | August 23-27, 2027 | Athens, Greece | A* | ✓ | 최우수 | 4 |
 | [SIGMOD (Round 1) 2028](https://2028.sigmod.org/) | 2027-01-10 | 2027-01-17 | AoE | 2027-04-25 | June 17-23, 2028 | Seoul, Korea | A* | ✓ | 최우수 | 4 |
 | [VLDB (February round) 2027](https://www.vldb.org/2027/important-dates.html) | 2027-01-25 | 2027-02-01 | America/Los_Angeles | 2027-03-15 | August 23-27, 2027 | Athens, Greece | A* | ✓ | 최우수 | 4 |
+| [EDBT (Cycle 1) 2028](https://edbticdt.github.io/2028/edbt-call-for-papers.html) | — | 2027-02-03 | AoE | 2027-04-05 | March 28-31, 2028 | Aarhus, Denmark | B | — | 우수 | 2 |
 | [VLDB (March round) 2027](https://www.vldb.org/2027/important-dates.html) | 2027-02-25 | 2027-03-01 | America/Los_Angeles | 2027-04-15 | August 23-27, 2027 | Athens, Greece | A* | ✓ | 최우수 | 4 |
 | [SIGMOD (Round 2) 2028](https://2028.sigmod.org/) | 2027-04-10 | 2027-04-17 | AoE | 2027-07-28 | June 17-23, 2028 | Seoul, Korea | A* | ✓ | 최우수 | 4 |
+| [EDBT (Cycle 2) 2028](https://edbticdt.github.io/2028/edbt-call-for-papers.html) | — | 2027-06-02 | AoE | 2027-08-09 | March 28-31, 2028 | Aarhus, Denmark | B | — | 우수 | 2 |
+| [PODS (Cycle 1) 2028](https://2028.sigmod.org/calls/dates/) | 2027-05-26 | 2027-06-02 | AoE | 2027-08-11 | June 17-23, 2028 | Seoul, Korea | A* | next tier | 최우수 | 3 |
 | [SIGMOD (Round 3) 2028](https://2028.sigmod.org/) | 2027-07-10 | 2027-07-17 | AoE | 2027-10-23 | June 17-23, 2028 | Seoul, Korea | A* | ✓ | 최우수 | 4 |
+| [EDBT (Cycle 3) 2028](https://edbticdt.github.io/2028/edbt-call-for-papers.html) | — | 2027-10-06 | AoE | 2027-12-06 | March 28-31, 2028 | Aarhus, Denmark | B | — | 우수 | 2 |
 | [SIGMOD (Round 4) 2028](https://2028.sigmod.org/) | 2027-10-10 | 2027-10-17 | AoE | 2028-01-23 | June 17-23, 2028 | Seoul, Korea | A* | ✓ | 최우수 | 4 |
+| [PODS (Cycle 2) 2028](https://2028.sigmod.org/calls/dates/) | 2027-12-01 | 2027-12-08 | AoE | 2028-02-09 | June 17-23, 2028 | Seoul, Korea | A* | next tier | 최우수 | 3 |
 
 ### Network (`NET`)
 
 | Conference | Abstract | Paper | Timezone | Notification | Conference dates | Venue | CORE | CSRankings | KIISE | BK21 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [IMC (Cycle 1) 2027](https://conferences.sigcomm.org/imc/2027/submission-instructions/) | 2026-11-10 | ~~2026-11-17~~ | AoE | 2027-02-25 | October 25-29, 2027 | Atlanta, GA, USA | A | ✓ | 우수 | 2 |
-| [CoNEXT (December cycle) 2027](https://conferences.sigcomm.org/co-next/2027/) | 2026-11-27 | 2026-12-04 | AoE | 2027-03-31 | December 6-9, 2027 | Rio de Janeiro, Brazil | A | — | 최우수 | 3 |
+| [CoNEXT (December cycle) 2027](https://conferences.sigcomm.org/co-next/2027/) | 2026-11-27 | ~~2026-12-04~~ | AoE | 2027-03-31 | December 6-9, 2027 | Rio de Janeiro, Brazil | A | — | 최우수 | 3 |
 | [SIGCOMM 2027](https://conferences.sigcomm.org/sigcomm/2027/submission/) | — | 2027-02-02 | AoE | — | August 8-12, 2027 | Bangkok, Thailand | A* | ✓ | 최우수 | 4 |
 | [IMC (Cycle 2) 2027](https://conferences.sigcomm.org/imc/2027/submission-instructions/) | 2027-03-31 | 2027-04-07 | AoE | 2027-07-22 | October 25-29, 2027 | Atlanta, GA, USA | A | ✓ | 우수 | 2 |
 | [CoNEXT (June cycle) 2027](https://conferences.sigcomm.org/co-next/2027/) | 2027-05-28 | 2027-06-04 | AoE | 2027-09-10 | December 6-9, 2027 | Rio de Janeiro, Brazil | A | — | 최우수 | 3 |
@@ -126,44 +133,45 @@ Regenerate this table with `python3 scripts/upcoming.py --markdown`.
 | [ICLR 2027](https://iclr.cc/Conferences/2027/CallForPapers) | 2026-09-18 | ~~2026-09-25~~ | AoE | 2026-12-16 | April 26-30, 2027 | San Francisco, CA, USA | A* | ✓ | 최우수 | — |
 | [NAACL 2027](https://2027.naacl.org/calls/main_conference_papers/) | — | ~~2026-10-12~~ | AoE | 2027-02-10 | June 1-5, 2027 | San Francisco, CA, USA | A | ✓ | 최우수 | 2 |
 | [CVPR 2027](https://cvpr.thecvf.com/Conferences/2027/CallForPapers) | 2026-11-10 | ~~2026-11-16~~ | AoE | 2027-02-25 | June 20-24, 2027 | Seattle, WA, USA | A* | ✓ | 최우수 | 4 |
-| [ACL 2027](https://2027.aclweb.org/calls/main/) | — | 2027-01-04 | AoE | — | August 17-22, 2027 | Kyoto, Japan | A* | ✓ | 최우수 | 4 |
+| [ACL 2027](https://2027.aclweb.org/calls/main/) | — | 2027-01-04 | AoE | 2027-05-07 | August 17-22, 2027 | Kyoto, Japan | A* | ✓ | 최우수 | 4 |
 | [IJCAI 2027](https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/) | 2027-01-04 | 2027-01-11 | AoE | 2027-04-21 | August 7-13, 2027 | Kyoto, Japan | A* | ✓ | 우수 | 4 |
 | [ICML 2027](https://icml.cc/Conferences/2027/CallForPapers) | 2027-01-14 | 2027-01-22 | AoE | 2027-05-03 | July 31 - August 6, 2027 | Rio de Janeiro, Brazil | A* | ✓ | 최우수 | 4 |
+| [ICCV 2027](https://iccv.thecvf.com/Conferences/2027/Dates) | 2027-03-04 | 2027-03-11 | AoE | 2027-06-09 | October 3-7, 2027 | Hong Kong | A* | ✓ | 최우수 | 4 |
 <!-- END conference-table -->
 
 ### Not yet listed
 
-56 conferences are tracked but have no open entry — either their next CFP is not out, or every
+52 conferences are tracked but have no open entry — either their next CFP is not out, or every
 round of their 2027 edition has closed and the next edition has not opened. They live in
 [`_data/watchlist.yml`](_data/watchlist.yml) with the page to confirm against and what is known so
 far. Several have announced a venue and dates while withholding deadlines:
 
-| Conference | Known as of 2026-11-29 |
+| Conference | Known as of 2026-12-26 |
 | --- | --- |
-| SOSP 2027 | Vancouver, Canada, November 30 - December 3, 2027. |
+| SOSP 2027 | Vancouver, Canada, November 30 - December 3, 2027. Submission site up, no dates. |
 | Euro-Par 2027 | Groningen, the Netherlands, August 23-27, 2027. Site up, no call yet. |
 | ICPP 2027 | Sapporo, Japan, September 13-17, 2027. "Call for Papers coming soon." |
 | NSDI '28 | Hyatt Regency Santa Clara, May 9-11, 2028. |
-| FAST '28 (Fall) | Grand Hyatt Seattle, February 28 - March 1, 2028. The Spring deadline is listed above; the preliminary call's Fall deadline could not be read from here. |
-| SC27 | Colorado Convention Center, Denver, November 14-19, 2027. |
+| FAST '28 (Fall) | Grand Hyatt Seattle, February 28 - March 1, 2028. The Spring deadline is listed above; the preliminary call's Fall deadline could not be read from here (trackers say 2027-09-07). |
 | PODC 2027 | Reykjavik University, Iceland, June 21-25, 2027. Call posted; its deadlines could not be read from here. |
+| CLUSTER 2027 | Rennes, France, September 21-24, 2027. Site up, no call yet. |
+| RTSS 2027 | Naples, Italy, November 30 - December 3, 2027. Deadlines TBD. |
 | ESWEEK 2027 | Long Beach, CA, October 10-15, 2027 (EMSOFT, CASES, CODES+ISSS). "CFP coming soon." |
-| ICCV 2027 | Hong Kong Convention and Exhibition Centre, October 2027. |
 | EMNLP 2027 | Mexico or Central America, tentatively early November 2027 (hybrid). |
 | NeurIPS 2027 | "Europe" — no city or dates yet. |
 | CVPR 2028 | San Antonio, TX; no dates yet. |
 
 The rest have nothing announced for their next edition:
 
-- **System**: SoCC, APSys, CLOUD, MASCOTS, SYSTOR, VEE, EMSOFT, RTSS, HotStorage, DIMES,
-  PLOS, and the next EuroSys, MMSys, SenSys and RTAS
-- **Architecture**: MICRO, ASPLOS, HPCA, PACT, IISWC, ICCAD, ISLPED, CASES, CODES+ISSS,
+- **System**: SoCC, APSys, CLOUD, MASCOTS, SYSTOR, VEE, HotStorage, DIMES, PLOS, and the
+  next EuroSys, MMSys, SenSys and RTAS
+- **Architecture**: MICRO, ASPLOS, HPCA, PACT, IISWC, ICCAD, ISLPED,
   NVMSA, GPGPU, HiPEAC, and the next ISCA, DAC, DATE and FPGA
-- **HPC**: SC, PPoPP, CLUSTER, PODC, and the next IPDPS
-- **ML System**: EuroMLSys, and the next MLSys
-- **Database**: BigData, CIDR (2028), and the next ICDE and EDBT
+- **HPC**: PPoPP, and the next IPDPS
+- **ML System**: the next MLSys
+- **Database**: BigData, CIDR (2028), and the next ICDE
 - **Network**: HotNets
-- **AI**: NeurIPS, ICLR (2028), CVPR (2028), ICCV, ECCV (2028), EMNLP, NAACL, AAAI (2028)
+- **AI**: ICLR (2028), ECCV (2028), NAACL, AAAI (2028)
 
 EMSOFT, CASES and CODES+ISSS share one set of deadlines through Embedded Systems Week, so they
 will open together. DIMES and PLOS are SOSP workshops, CHEOPS is a EuroSys workshop, and GPGPU
@@ -214,8 +222,8 @@ extended date, which would make an estimate run late, so a table in the script o
 the original from the official call. On 2026-10-28 every base was checked against the previous
 edition's call; eleven dataset dates turned out to be extensions or the wrong timezone (ICDCS,
 GPGPU, CF, ISLPED, Euro-Par, CLOUD, PACT, CLUSTER, SYSTOR, RTSS, HotStorage) and were replaced.
-The same table covers series the dataset does not track. MASCOTS and NVMSA rest on an
-aggregator's listing because their official pages could not be read; PLOS (no deadline found)
+The same table covers series the dataset does not track. NVMSA rests on an aggregator's
+listing because its official page could not be read; PLOS (no deadline found)
 and VEE (last held in 2022) get no estimate. ICCV and ECCV run every other year, so their
 estimates move the last deadline forward two years; NAACL meets irregularly and gets none. For
 ACL-family conferences (EMNLP) the base is the ACL Rolling Review submission deadline, not the

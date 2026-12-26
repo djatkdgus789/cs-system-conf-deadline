@@ -8,7 +8,7 @@
 # moved forward one year, and is shown on the site with "(Expected)" after the
 # countdown. Real CFP dates go in _data/conferences/ instead.
 #
-# Generated 2026-12-01 from ccfddl/ccf-deadlines and the MANUAL table.
+# Generated 2026-12-26 from ccfddl/ccf-deadlines and the MANUAL table.
 
 - title: GPGPU
   year: 2027
@@ -22,17 +22,6 @@
   - HPC
   based_on: 'GPGPU 2026: 2026-01-14 23:59:59 (AoE)'
   based_on_source: GPGPU 2026 call (with ASPLOS '26), before its extension
-- title: EDBT (Cycle 1)
-  year: 2028
-  id: edbt28r1x
-  expected: true
-  link: https://edbticdt2027.github.io/
-  deadline: '2027-02-04 17:00:00'
-  timezone: America/Los_Angeles
-  sub: &id001
-  - DB
-  based_on: 'EDBT 2027: 2026-02-04 17:00:00 (America/Los_Angeles)'
-  based_on_source: EDBT 2027 important dates ("All times are 5pm PST")
 - title: SoCC (first round)
   year: 2027
   id: socc27r1x
@@ -41,23 +30,10 @@
   abstract_deadline: '2027-02-06 23:59:59'
   deadline: '2027-02-13 23:59:59'
   timezone: AoE
-  sub: &id002
+  sub: &id001
   - SYS
   based_on: 'SoCC 2026: 2026-02-13 23:59:59 (AoE)'
   based_on_source: ccf-deadlines (https://acmsocc.org/2026/)
-- title: EuroMLSys
-  year: 2027
-  id: euromlsys27x
-  expected: true
-  link: https://euromlsys.eu/
-  deadline: '2027-02-15 23:59:59'
-  timezone: AoE
-  sub:
-  - MLSYS
-  - SYS
-  based_on: 'EuroMLSys 2026: 2026-02-15 23:59:59 (AoE)'
-  based_on_source: EuroMLSys 2026 call, site source euromlsys/euromlsys.github.io (before its extension
-    to 02-24)
 - title: PODC
   year: 2027
   id: podc27x
@@ -83,18 +59,7 @@
   - HPC
   based_on: 'Euro-Par 2026: 2026-03-06 23:59:59 (AoE)'
   based_on_source: Euro-Par 2026 call for papers, before its extension
-- title: ICCV
-  year: 2027
-  id: iccv27x
-  expected: true
-  link: https://iccv.thecvf.com/
-  abstract_deadline: '2027-03-04 09:59:59'
-  deadline: '2027-03-08 09:59:59'
-  timezone: UTC
-  sub:
-  - AI
-  based_on: 'ICCV 2025: 2025-03-08 09:59:59 (UTC)'
-  based_on_source: ccf-deadlines (https://iccv.thecvf.com/Conferences/2025)
+  known: Groningen, the Netherlands, August 23-27, 2027. Site up, no call yet.
 - title: CLOUD
   year: 2027
   id: cloud27x
@@ -130,6 +95,7 @@
   - SYS
   based_on: 'EMSOFT 2026: 2026-03-30 23:59:59 (AoE)'
   based_on_source: ccf-deadlines (https://esweek.org/emsoft/)
+  known: Embedded Systems Week, Long Beach, CA, October 10-15, 2027. "CFP coming soon."
 - title: CASES
   year: 2027
   id: cases27x
@@ -141,6 +107,7 @@
   - ARCH
   based_on: 'CASES 2026: 2026-03-30 23:59:59 (AoE)'
   based_on_source: ESWEEK 2026 journal-track deadline (shared by EMSOFT, CASES and CODES+ISSS)
+  known: Embedded Systems Week, Long Beach, CA, October 10-15, 2027. "CFP coming soon."
 - title: CODES+ISSS
   year: 2027
   id: codesisss27x
@@ -153,6 +120,7 @@
   - ARCH
   based_on: 'CODES+ISSS 2026: 2026-03-30 23:59:59 (AoE)'
   based_on_source: ccf-deadlines (https://esweek.org/codes_isss_cfp/)
+  known: Embedded Systems Week, Long Beach, CA, October 10-15, 2027. "CFP coming soon."
 - title: SOSP
   year: 2027
   id: sosp27x
@@ -165,6 +133,7 @@
   - SYS
   based_on: 'SOSP 2026: 2026-04-01 23:59:59 (AoE)'
   based_on_source: ccf-deadlines (https://sigops.org/s/conferences/sosp/2026/index.html)
+  known: Vancouver, Canada, November 30 - December 3, 2027. No call yet.
 - title: MICRO
   year: 2027
   id: micro27x
@@ -178,18 +147,6 @@
   - SYS
   based_on: 'MICRO 2026: 2026-04-07 23:59:59 (UTC-4)'
   based_on_source: ccf-deadlines (https://microarch.org/micro59/)
-- title: SC
-  year: 2027
-  id: sc27x
-  expected: true
-  link: https://supercomputing.org/
-  abstract_deadline: '2027-04-01 23:59:59'
-  deadline: '2027-04-08 23:59:59'
-  timezone: AoE
-  sub:
-  - HPC
-  based_on: 'SC 2026: 2026-04-08 23:59:59 (AoE)'
-  based_on_source: ccf-deadlines (https://sc26.supercomputing.org/)
 - title: ICCAD
   year: 2027
   id: iccad27x
@@ -209,7 +166,7 @@
   link: https://www.asplos-conference.org/
   deadline: '2027-04-15 23:59:59'
   timezone: AoE
-  sub: &id003
+  sub: &id002
   - ARCH
   - SYS
   based_on: 'ASPLOS 2027: 2026-04-15 23:59:59 (AoE)'
@@ -233,11 +190,12 @@
   abstract_deadline: '2027-04-16 23:59:59'
   deadline: '2027-04-23 23:59:59'
   timezone: UTC-4
-  sub: &id004
+  sub: &id003
   - SYS
   - NET
   based_on: 'NSDI 2027: 2026-04-23 23:59:59 (UTC-4)'
   based_on_source: ccf-deadlines (https://www.usenix.org/conference/nsdi27)
+  known: Hyatt Regency Santa Clara, May 9-11, 2028. No call yet.
 - title: PACT
   year: 2027
   id: pact27x
@@ -262,6 +220,7 @@
   - HPC
   based_on: 'CLUSTER 2026: 2026-04-30 23:59:59 (AoE)'
   based_on_source: IEEE CLUSTER 2026 site source, original (struck-through) dates
+  known: Rennes, France, September 21-24, 2027. No call yet.
 - title: ICPP
   year: 2027
   id: icpp27x
@@ -274,6 +233,7 @@
   - HPC
   based_on: 'ICPP 2026: 2026-05-01 23:59:59 (AoE)'
   based_on_source: ccf-deadlines (https://icpp2026.github.io/)
+  known: Sapporo, Japan, September 13-17, 2027. Call "coming soon".
 - title: NeurIPS
   year: 2027
   id: neurips27x
@@ -286,6 +246,7 @@
   - AI
   based_on: 'NeurIPS 2026: 2026-05-07 11:59:59 (UTC)'
   based_on_source: ccf-deadlines (https://neurips.cc/Conferences/2026)
+  known: Somewhere in Europe (the only detail announced) - no city, dates or call yet.
 - title: EuroSys (Spring)
   year: 2028
   id: eurosys28r1x
@@ -294,7 +255,7 @@
   abstract_deadline: '2027-05-07 23:59:59'
   deadline: '2027-05-14 23:59:59'
   timezone: AoE
-  sub: &id005
+  sub: &id004
   - SYS
   based_on: 'EuroSys 2027: 2026-05-14 23:59:59 (AoE)'
   based_on_source: ccf-deadlines (https://2027.eurosys.org/)
@@ -356,6 +317,7 @@
   based_on: 'EMNLP 2026: 2026-05-25 23:59:59 (AoE)'
   based_on_source: 'EMNLP 2026 call: ARR May 2026 cycle (the dataset''s second date is the commitment
     deadline, not a submission round)'
+  known: Hybrid, in Mexico or Central America, tentatively early November 2027. No ARR cycle named yet.
 - title: RTSS
   year: 2027
   id: rtss27x
@@ -368,6 +330,7 @@
   - SYS
   based_on: 'RTSS 2026: 2026-05-26 23:59:59 (AoE)'
   based_on_source: RTSS 2026 call for papers (abstract and paper split on 2026-04-10)
+  known: Naples, Italy, November 30 - December 3, 2027. Deadlines TBD.
 - title: DIMES
   year: 2027
   id: dimes27x
@@ -409,21 +372,11 @@
   abstract_deadline: '2027-05-29 23:59:59'
   deadline: '2027-06-05 23:59:59'
   timezone: AoE
-  sub: &id006
+  sub: &id005
   - SYS
   - NET
   based_on: 'SenSys 2027: 2026-06-05 23:59:59 (AoE)'
   based_on_source: ccf-deadlines (https://sensys.acm.org/2027/)
-- title: EDBT (Cycle 2)
-  year: 2028
-  id: edbt28r2x
-  expected: true
-  link: https://edbticdt2027.github.io/
-  deadline: '2027-06-10 17:00:00'
-  timezone: America/Los_Angeles
-  sub: *id001
-  based_on: 'EDBT 2027: 2026-06-10 17:00:00 (America/Los_Angeles)'
-  based_on_source: EDBT 2027 important dates ("All times are 5pm PST")
 - title: ICDE (Round 1)
   year: 2028
   id: icde28r1x
@@ -431,7 +384,7 @@
   link: https://icde2027.github.io/
   deadline: '2027-06-11 17:00:00'
   timezone: America/Los_Angeles
-  sub: &id007
+  sub: &id006
   - DB
   based_on: 'ICDE 2027: 2026-06-11 17:00:00 (America/Los_Angeles)'
   based_on_source: ccf-deadlines (https://icde2027.github.io/)
@@ -443,7 +396,7 @@
   abstract_deadline: '2027-07-07 23:59:59'
   deadline: '2027-07-14 23:59:59'
   timezone: AoE
-  sub: *id002
+  sub: *id001
   based_on: 'SoCC 2026: 2026-07-14 23:59:59 (AoE)'
   based_on_source: ccf-deadlines (https://acmsocc.org/2026/)
 - title: HotNets
@@ -523,7 +476,7 @@
   link: https://www.asplos-conference.org/
   deadline: '2027-09-09 23:59:59'
   timezone: AoE
-  sub: *id003
+  sub: *id002
   based_on: 'ASPLOS 2027: 2026-09-09 23:59:59 (AoE)'
   based_on_source: ccf-deadlines (https://www.asplos-conference.org/asplos2027/cfp/)
 - title: FAST (Fall)
@@ -537,8 +490,8 @@
   - SYS
   based_on: 'FAST 2027: 2026-09-15 23:59:59 (AoE)'
   based_on_source: ccf-deadlines (https://www.usenix.org/conference/fast27)
-  known: Preliminary call posted; its Fall deadline is not confirmed yet. Grand Hyatt Seattle, February
-    28 - March 1, 2028.
+  known: Preliminary call posted; its Fall deadline is not confirmed yet (trackers say 2027-09-07). Grand
+    Hyatt Seattle, February 28 - March 1, 2028.
 - title: NSDI (Fall)
   year: 2028
   id: nsdi28r2x
@@ -547,9 +500,10 @@
   abstract_deadline: '2027-09-10 23:59:59'
   deadline: '2027-09-17 23:59:59'
   timezone: UTC-4
-  sub: *id004
+  sub: *id003
   based_on: 'NSDI 2027: 2026-09-17 23:59:59 (UTC-4)'
   based_on_source: ccf-deadlines (https://www.usenix.org/conference/nsdi27)
+  known: Hyatt Regency Santa Clara, May 9-11, 2028. No call yet.
 - title: MMSys (Round 1)
   year: 2028
   id: mmsys28r1x
@@ -558,7 +512,7 @@
   abstract_deadline: '2027-09-17 23:59:59'
   deadline: '2027-09-17 23:59:59'
   timezone: AoE
-  sub: &id008
+  sub: &id007
   - SYS
   - NET
   based_on: 'MMSys 2027: 2026-09-17 23:59:59 (AoE)'
@@ -583,7 +537,7 @@
   abstract_deadline: '2027-09-17 23:59:59'
   deadline: '2027-09-24 23:59:59'
   timezone: AoE
-  sub: *id005
+  sub: *id004
   based_on: 'EuroSys 2027: 2026-09-24 23:59:59 (AoE)'
   based_on_source: ccf-deadlines (https://2027.eurosys.org/)
 - title: ICLR
@@ -598,16 +552,6 @@
   - AI
   based_on: 'ICLR 2027: 2026-09-25 23:59:59 (AoE)'
   based_on_source: ccf-deadlines (https://iclr.cc/Conferences/2027)
-- title: EDBT (Cycle 3)
-  year: 2028
-  id: edbt28r3x
-  expected: true
-  link: https://edbticdt2027.github.io/
-  deadline: '2027-10-07 17:00:00'
-  timezone: America/Los_Angeles
-  sub: *id001
-  based_on: 'EDBT 2027: 2026-10-07 17:00:00 (America/Los_Angeles)'
-  based_on_source: EDBT 2027 important dates ("All times are 5pm PST")
 - title: FPGA
   year: 2028
   id: fpga28x
@@ -663,7 +607,7 @@
   abstract_deadline: '2027-10-29 23:59:59'
   deadline: '2027-11-05 23:59:59'
   timezone: AoE
-  sub: *id006
+  sub: *id005
   based_on: 'SenSys 2027: 2026-11-05 23:59:59 (AoE)'
   based_on_source: ccf-deadlines (https://sensys.acm.org/2027/)
 - title: ICDE (Round 2)
@@ -673,7 +617,7 @@
   link: https://icde2027.github.io/
   deadline: '2027-11-11 17:00:00'
   timezone: America/Los_Angeles
-  sub: *id007
+  sub: *id006
   based_on: 'ICDE 2027: 2026-11-11 17:00:00 (America/Los_Angeles)'
   based_on_source: ccf-deadlines (https://icde2027.github.io/)
 - title: ISCA
@@ -701,6 +645,7 @@
   - AI
   based_on: 'CVPR 2027: 2026-11-16 23:59:59 (UTC-12)'
   based_on_source: ccf-deadlines (https://cvpr.thecvf.com/Conferences/2027)
+  known: San Antonio, TX; no dates or call yet.
 - title: DAC
   year: 2028
   id: dac28x
@@ -721,7 +666,7 @@
   abstract_deadline: '2027-11-19 23:59:59'
   deadline: '2027-11-19 23:59:59'
   timezone: AoE
-  sub: *id008
+  sub: *id007
   based_on: 'MMSys 2027: 2026-11-19 23:59:59 (AoE)'
   based_on_source: ccf-deadlines (https://2027.acmmmsys.org)
 - title: ECCV
